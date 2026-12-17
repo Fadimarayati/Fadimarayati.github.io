@@ -1,0 +1,1524 @@
+{
+  "2026": [
+    {
+      "title": "Dual mRNA delivery corrects physical and biochemical deficits in a mouse model of trifunctional protein deficiency",
+      "authors": "von Beck T, Terranova T, Marayati BF, et al.",
+      "journal": "Mol Ther Nucleic Acids. 2026:103218.",
+      "url": "https://doi.org/10.1016/j.omtn.2026.103218",
+      "takeaway": "Delivering mRNAs for both subunits of mitochondrial trifunctional protein improved metabolic measures and cold tolerance in a mouse model of the deficiency.",
+      "contribution": "Coauthor · #3"
+    },
+    {
+      "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+      "authors": "Avsec Ž, Latysheva N, Cheng J, et al.",
+      "journal": "Nature. 2026;649(8099):1206-1218.",
+      "url": "https://doi.org/10.1038/s41586-025-10014-0",
+      "takeaway": "AlphaGenome matched or surpassed the strongest external models on 25 of 26 tests of how genetic variants affect gene regulation.",
+      "pick": 1
+    },
+    {
+      "title": "Efficacy and Safety of an mRNA Seasonal Influenza Vaccine in Adults",
+      "authors": "Leroux-Roels I, Huang G, Ferguson M, et al.",
+      "journal": "N Engl J Med. 2026;394(18):1803-1813.",
+      "url": "https://doi.org/10.1056/nejmoa2516491",
+      "takeaway": "In adults aged 50 and older, mRNA-1010 showed 26.6% relative efficacy over a standard-dose influenza vaccine, with more short-term reactions.",
+      "pick": 2
+    },
+    {
+      "title": "Vaccination elicits HIV broadly neutralizing antibodies in primates",
+      "authors": "Steichen JM, Madden PJ, Flynn CT, et al.",
+      "journal": "Nature. 2026;656(8128):723-733.",
+      "url": "https://doi.org/10.1038/s41586-026-10837-5",
+      "takeaway": "A vaccine induced broadly neutralizing HIV antibodies in outbred nonhuman primates, an important step toward testing the approach in humans.",
+      "pick": 3
+    },
+    {
+      "title": "Cabotegravir plus Rilpivirine for Persons with HIV and Adherence Challenges",
+      "authors": "Rana AI, Zheng L, Castillo-Mancilla J, et al.",
+      "journal": "N Engl J Med. 2026;394(9):858-871.",
+      "url": "https://doi.org/10.1056/nejmoa2508228",
+      "takeaway": "Among people with HIV who struggled with daily pills, treatment regimens failed by week 48 in 22.8% on long-acting injections versus 41.2% on standard care.",
+      "pick": 4
+    },
+    {
+      "title": "Individualized mRNA vaccines evoke durable T cell immunity in adjuvant TNBC",
+      "authors": "Sahin U, Schmidt M, Derhovanessian E, et al.",
+      "journal": "Nature. 2026;651(8107):1088-1096.",
+      "url": "https://doi.org/10.1038/s41586-025-10004-2",
+      "takeaway": "Individualized mRNA vaccination elicited functional tumor-specific T cells that persisted for years in patients with triple-negative breast cancer.",
+      "pick": 5
+    },
+    {
+      "title": "Artificial intelligence-guided design of LNPs for in vivo targeted mRNA delivery via analysis of the spatial conformation of ionizable lipids",
+      "authors": "Su LJ, Wang NN, Luo R, et al.",
+      "journal": "Nat Biomed Eng. 2026;10(12):2690-2706.",
+      "url": "https://doi.org/10.1038/s41551-026-01640-8",
+      "takeaway": "Machine learning guided the selection of a lipid that directed mRNA delivery toward the spleen in preclinical models.",
+      "pick": 6
+    },
+    {
+      "title": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
+      "authors": "Vafai SB, Täubel J, Ashdown T, et al.",
+      "journal": "N Engl J Med. 2026;395(7):648-659.",
+      "url": "https://doi.org/10.1056/nejmoa2601283",
+      "takeaway": "A single infusion of a base editor reduced LDL cholesterol by up to 62% on average in the highest dose group of an early clinical study.",
+      "pick": 7
+    },
+    {
+      "title": "Long-term efficacy and safety of the single-dose tetravalent Butantan dengue vaccine",
+      "authors": "Kallás EG, Moreira JA, Patiño EG, et al.",
+      "journal": "Nat Med. 2026;32(4):1393-1400.",
+      "url": "https://doi.org/10.1038/s41591-026-04255-3",
+      "takeaway": "A single dengue vaccine dose showed 65% efficacy over five years against symptomatic disease from the two serotypes observed in the trial.",
+      "pick": 8
+    },
+    {
+      "title": "BCMA-directed mRNA CAR T cell therapy for myasthenia gravis: a randomized, double-blind, placebo-controlled phase 2b trial",
+      "authors": "Vu T, Durmus H, Rivner M, et al.",
+      "journal": "Nat Med. 2026;32(3):1131-1141.",
+      "url": "https://doi.org/10.1038/s41591-025-04171-y",
+      "takeaway": "In a small randomized myasthenia gravis trial, 10 of 15 patients receiving mRNA CAR T cells met the three-month improvement threshold versus 3 of 11 on placebo.",
+      "pick": 9
+    },
+    {
+      "title": "A multi-agent system for automating scientific discovery",
+      "authors": "Ghareeb AE, Chang B, Mitchener L, et al.",
+      "journal": "Nature. 2026;655(8122):497-505.",
+      "url": "https://doi.org/10.1038/s41586-026-10652-y",
+      "takeaway": "The AI system Robin proposed a therapeutic approach to macular degeneration and identified two compounds whose activity researchers confirmed in cultured cells.",
+      "pick": 10
+    }
+  ],
+  "2025": [
+    {
+      "title": "An integrated workflow for structural virology with a 100 keV electron microscope",
+      "authors": "Pathirage R, Dutta M, Parsons RJ, Lella M, Atwood E, Zhang QE, May A, Johnson A, Huang X, Flemming J, Kumar U, Marayati BF, et al.",
+      "journal": "bioRxiv. 2025.",
+      "url": "https://doi.org/10.64898/2025.12.08.693081",
+      "takeaway": "A research group running its own 100 keV cryo-electron microscope obtained viral structures detailed enough to build atomic models.",
+      "contribution": "Coauthor · #12"
+    },
+    {
+      "title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+      "authors": "Musunuru K, Grandinette SA, Wang X, et al.",
+      "journal": "N Engl J Med. 2025;392(22):2235-2243.",
+      "url": "https://doi.org/10.1056/nejmoa2504747",
+      "takeaway": "An infant with severe CPS1 deficiency tolerated more dietary protein and needed less medication after personalized gene editing, with longer follow-up still needed.",
+      "pick": 1
+    },
+    {
+      "title": "RNA neoantigen vaccines prime long-lived CD8⁺ T cells in pancreatic cancer",
+      "authors": "Sethna Z, Guasp P, Reiche C, et al.",
+      "journal": "Nature. 2025;639(8056):1042-1051.",
+      "url": "https://doi.org/10.1038/s41586-024-08508-4",
+      "takeaway": "In pancreatic cancer vaccine responders, durable tumor-specific T-cell clones persisted for years and correlated with delayed recurrence.",
+      "pick": 2
+    },
+    {
+      "title": "Vaccination with mRNA-encoded nanoparticles drives early maturation of HIV bnAb precursors in humans",
+      "authors": "Willis JR, Prabhakaran M, Muthui M, et al.",
+      "journal": "Science. 2025;389(6759):eadr8382.",
+      "url": "https://doi.org/10.1126/science.adr8382",
+      "takeaway": "A second, distinct vaccine advanced the maturation of HIV antibody precursors in people, supporting a sequential vaccination strategy.",
+      "pick": 3
+    },
+    {
+      "title": "In vivo CAR T cell generation to treat cancer and autoimmune disease",
+      "authors": "Hunter TL, Bao Y, Zhang Y, et al.",
+      "journal": "Science. 2025;388(6753):1311-1317.",
+      "url": "https://doi.org/10.1126/science.ads8473",
+      "takeaway": "Targeted mRNA nanoparticles generated CAR T cells directly in animals, controlling tumors in humanized mice and depleting B cells in monkeys.",
+      "pick": 4
+    },
+    {
+      "title": "Simulating 500 million years of evolution with a language model",
+      "authors": "Hayes T, Rao R, Akin H, et al.",
+      "journal": "Science. 2025;387(6736):850-858.",
+      "url": "https://doi.org/10.1126/science.ads0018",
+      "takeaway": "The ESM3 model generated a functional fluorescent protein sharing only 58% sequence identity with known fluorescent proteins.",
+      "pick": 5
+    },
+    {
+      "title": "Vaccination with mRNA-encoded membrane-anchored HIV envelope trimers elicited tier 2 neutralizing antibodies in a phase 1 clinical trial",
+      "authors": "Parks KR, Moodie Z, Allen MA, et al.",
+      "journal": "Sci Transl Med. 2025;17(809):eady6831.",
+      "url": "https://doi.org/10.1126/scitranslmed.ady6831",
+      "takeaway": "After three doses, 80% of recipients of membrane-anchored HIV trimers developed antibodies neutralizing the matched tier 2 virus versus 4% given soluble trimers.",
+      "pick": 6
+    },
+    {
+      "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+      "authors": "Guo D, Yang D, Zhang H, et al.",
+      "journal": "Nature. 2025;645(8081):633-638.",
+      "url": "https://doi.org/10.1038/s41586-025-09422-z",
+      "takeaway": "DeepSeek-R1 showed how reinforcement learning could foster complex reasoning behavior in a language model and transfer that ability to smaller models.",
+      "pick": 7
+    },
+    {
+      "title": "Efficient mRNA delivery to resting T cells to reverse HIV latency",
+      "authors": "Cevaal PM, Kan S, Fisher BM, et al.",
+      "journal": "Nat Commun. 2025;16(1):4979.",
+      "url": "https://doi.org/10.1038/s41467-025-60001-2",
+      "takeaway": "Lipid nanoparticles delivered mRNA into resting CD4 T cells without broadly activating them and increased HIV transcription in cells studied outside the body.",
+      "pick": 8
+    },
+    {
+      "title": "Impact of an international HIV funding crisis on HIV infections and mortality in low-income and middle-income countries: a modelling study",
+      "authors": "Brink DT, Martin-Hughes R, Bowring AL, et al.",
+      "journal": "Lancet HIV. 2025;12(5):e346-e354.",
+      "url": "https://doi.org/10.1016/s2352-3018(25)00074-8",
+      "takeaway": "Models projected that sustained international funding cuts could reverse years of progress against HIV by 2030, particularly in sub-Saharan Africa.",
+      "pick": 9
+    },
+    {
+      "title": "SARS-CoV-2 mRNA vaccines sensitize tumours to immune checkpoint blockade",
+      "authors": "Grippin AJ, Marconi C, Copling S, et al.",
+      "journal": "Nature. 2025;647(8089):488-497.",
+      "url": "https://doi.org/10.1038/s41586-025-09655-y",
+      "takeaway": "COVID-19 mRNA vaccination near the start of checkpoint therapy correlated with longer survival in cancer cohorts, with animal experiments supporting an immune mechanism.",
+      "pick": 10
+    }
+  ],
+  "2024": [
+    {
+      "title": "The Cross-Regulation Between Set1, Clr4, and Lsd1/2 in Schizosaccharomyces pombe",
+      "authors": "Liu H, Marayati BF, de la Cerda D, et al.",
+      "journal": "PLoS Genet. 2024;20(1):e1011107.",
+      "url": "https://doi.org/10.1371/journal.pgen.1011107",
+      "takeaway": "Set1 and Clr4 regulated the abundance of Lsd1 and Lsd2, linking opposing chromatin modifications to gene expression under stress.",
+      "contribution": "Coauthor · #2"
+    },
+    {
+      "title": "Programmable protein expression using a genetically encoded m⁶A sensor",
+      "authors": "Marayati BF, Thompson MG, Holley CL, et al.",
+      "journal": "Nat Biotechnol. 2024;42(9):1417-1428.",
+      "url": "https://doi.org/10.1038/s41587-023-01978-3",
+      "takeaway": "GEMS converted m⁶A methylation in living cells into a measurable signal and could couple that signal to production of a chosen protein.",
+      "contribution": "First author"
+    },
+    {
+      "title": "GEMS enables mRNA m⁶A methylation sensing in living cells and m⁶A-coupled protein delivery",
+      "authors": "Marayati BF & Meyer KD",
+      "journal": "Nat Biotechnol. 2024;42:1362–1363.",
+      "url": "https://doi.org/10.1038/s41587-023-01997-0",
+      "takeaway": "The GEMS sensor links RNA methylation in a living cell to a visible readout or the expression of an effector protein.",
+      "contribution": "CV-listed briefing"
+    },
+    {
+      "title": "Twice-Yearly Lenacapavir or Daily F/TAF for HIV Prevention in Cisgender Women",
+      "authors": "Bekker LG, Das M, Abdool Karim Q, et al.",
+      "journal": "N Engl J Med. 2024;391(13):1179-1192.",
+      "url": "https://doi.org/10.1056/nejmoa2407001",
+      "takeaway": "No HIV infections occurred among the 2,134 participants who received twice-yearly lenacapavir in PURPOSE 1.",
+      "pick": 1
+    },
+    {
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "authors": "Abramson J, Adler J, Dunger J, et al.",
+      "journal": "Nature. 2024;630(8016):493-500.",
+      "url": "https://doi.org/10.1038/s41586-024-07487-w",
+      "takeaway": "AlphaFold 3 extended structure prediction to complexes containing proteins, DNA, RNA, small molecules and other molecular partners.",
+      "pick": 2
+    },
+    {
+      "title": "Individualised neoantigen therapy mRNA-4157 (V940) plus pembrolizumab versus pembrolizumab monotherapy in resected melanoma (KEYNOTE-942): a randomised, phase 2b study",
+      "authors": "Weber JS, Carlino MS, Khattak A, et al.",
+      "journal": "Lancet. 2024;403(10427):632-644.",
+      "url": "https://doi.org/10.1016/s0140-6736(23)02268-7",
+      "takeaway": "After high-risk melanoma surgery, 18-month recurrence-free survival was 79% with personalized mRNA vaccination plus pembrolizumab versus 62% with pembrolizumab alone, though the hazard-ratio interval included no effect.",
+      "pick": 3
+    },
+    {
+      "title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+      "authors": "Frangoul H, Locatelli F, Sharma A, et al.",
+      "journal": "N Engl J Med. 2024;390(18):1649-1662.",
+      "url": "https://doi.org/10.1056/nejmoa2309676",
+      "takeaway": "In an early analysis, 29 of 30 evaluable patients with severe sickle cell disease remained free of severe vaso-occlusive crises for at least a year after gene editing.",
+      "pick": 4
+    },
+    {
+      "title": "Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization",
+      "authors": "Shattock AJ, Johnson HC, Sim SY, et al.",
+      "journal": "Lancet. 2024;403(10441):2307-2316.",
+      "url": "https://doi.org/10.1016/s0140-6736(24)00850-x",
+      "takeaway": "Researchers estimated that vaccination against 14 pathogens prevented 154 million deaths worldwide between 1974 and 2024.",
+      "pick": 5
+    },
+    {
+      "title": "Twice-Yearly Lenacapavir for HIV Prevention in Men and Gender-Diverse Persons",
+      "authors": "Kelley CF, Acevedo-Quiñones M, Agwu AL, et al.",
+      "journal": "N Engl J Med. 2025;392(13):1261-1276.",
+      "url": "https://doi.org/10.1056/nejmoa2411858",
+      "takeaway": "Twice-yearly lenacapavir reduced HIV incidence by 96% relative to estimated background incidence among men and gender-diverse participants in PURPOSE 2.",
+      "pick": 6
+    },
+    {
+      "title": "Safety and efficacy of malaria vaccine candidate R21/Matrix-M in African children: a multicentre, double-blind, randomised, phase 3 trial",
+      "authors": "Datoo MS, Dicko A, Tinto H, et al.",
+      "journal": "Lancet. 2024;403(10426):533-544.",
+      "url": "https://doi.org/10.1016/s0140-6736(23)02511-4",
+      "takeaway": "The R21 malaria vaccine protected children in both seasonal and year-round transmission settings during the first year of follow-up.",
+      "pick": 7
+    },
+    {
+      "title": "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050",
+      "authors": "GBD 2021 Antimicrobial Resistance Collaborators.",
+      "journal": "Lancet. 2024;404(10459):1199-1226.",
+      "url": "https://doi.org/10.1016/s0140-6736(24)01867-1",
+      "takeaway": "Global estimates put deaths directly attributable to bacterial drug resistance at 1.14 million in 2021, with deaths shifting toward older adults.",
+      "pick": 8
+    },
+    {
+      "title": "Vutrisiran in Patients with Transthyretin Amyloidosis with Cardiomyopathy",
+      "authors": "Fontana M, Berk JL, Gillmore JD, et al.",
+      "journal": "N Engl J Med. 2025;392(1):33-44.",
+      "url": "https://doi.org/10.1056/nejmoa2409134",
+      "takeaway": "Vutrisiran reduced the combined burden of death and recurrent cardiovascular events in people with transthyretin amyloid cardiomyopathy.",
+      "pick": 9
+    },
+    {
+      "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+      "authors": "Cui H, Wang C, Maan H, et al.",
+      "journal": "Nat Methods. 2024;21(8):1470-1480.",
+      "url": "https://doi.org/10.1038/s41592-024-02201-0",
+      "takeaway": "Pretraining scGPT on millions of single cells gave one model a starting point for tasks including cell annotation and predicting perturbation responses.",
+      "pick": 10
+    }
+  ],
+  "2023": [
+    {
+      "title": "In situ visualization of m6A sites in cellular mRNAs",
+      "authors": "Sheehan CJ, Marayati BF, Bhatia J, et al.",
+      "journal": "Nucleic Acids Res. 2023;51(20):e101.",
+      "url": "https://doi.org/10.1093/nar/gkad787",
+      "takeaway": "DART-FISH mapped individual m⁶A sites in single cells and showed that methylation alone did not direct transcripts into stress granules during oxidative stress.",
+      "contribution": "Coauthor · #2"
+    },
+    {
+      "title": "Personalized RNA neoantigen vaccines stimulate T cells in pancreatic cancer",
+      "authors": "Rojas LA, Sethna Z, Soares KC, et al.",
+      "journal": "Nature. 2023;618(7963):144-150.",
+      "url": "https://doi.org/10.1038/s41586-023-06063-y",
+      "takeaway": "In a small pancreatic cancer study, 8 of 16 patients mounted vaccine-induced T-cell responses and these responders had longer recurrence-free survival.",
+      "pick": 1
+    },
+    {
+      "title": "Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants",
+      "authors": "Kampmann B, Madhi SA, Munjal I, et al.",
+      "journal": "N Engl J Med. 2023;388(16):1451-1464.",
+      "url": "https://doi.org/10.1056/nejmoa2216480",
+      "takeaway": "Maternal RSV vaccination reduced severe medically attended RSV lower respiratory illness in infants by 81.8% through their first 90 days.",
+      "pick": 2
+    },
+    {
+      "title": "Efficacy and Safety of an mRNA-Based RSV PreF Vaccine in Older Adults",
+      "authors": "Wilson E, Goswami J, Baqui AH, et al.",
+      "journal": "N Engl J Med. 2023;389(24):2233-2244.",
+      "url": "https://doi.org/10.1056/nejmoa2307079",
+      "takeaway": "In adults aged 60 or older, an mRNA vaccine showed 83.7% efficacy against RSV lower respiratory disease with at least two symptoms.",
+      "pick": 3
+    },
+    {
+      "title": "Pitavastatin to Prevent Cardiovascular Disease in HIV Infection",
+      "authors": "Grinspoon SK, Fitch KV, Zanni MV, et al.",
+      "journal": "N Engl J Med. 2023;389(8):687-699.",
+      "url": "https://doi.org/10.1056/nejmoa2304146",
+      "takeaway": "Pitavastatin reduced major cardiovascular events by 35% in people living with HIV who had low-to-moderate cardiovascular risk.",
+      "pick": 4
+    },
+    {
+      "title": "A draft human pangenome reference",
+      "authors": "Liao WW, Asri M, Ebler J, et al.",
+      "journal": "Nature. 2023;617(7960):312-324.",
+      "url": "https://doi.org/10.1038/s41586-023-05896-x",
+      "takeaway": "A draft pangenome assembled from 47 genetically diverse individuals captured major stretches of DNA missing from the standard human reference.",
+      "pick": 5
+    },
+    {
+      "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+      "authors": "Lin Z, Akin H, Rao R, et al.",
+      "journal": "Science. 2023;379(6637):1123-1130.",
+      "url": "https://doi.org/10.1126/science.ade2574",
+      "takeaway": "A protein language model predicted structures for more than 600 million metagenomic sequences, making structural analysis possible on a vastly larger scale.",
+      "pick": 6
+    },
+    {
+      "title": "Large language models encode clinical knowledge",
+      "authors": "Singhal K, Azizi S, Tu T, et al.",
+      "journal": "Nature. 2023;620(7972):172-180.",
+      "url": "https://doi.org/10.1038/s41586-023-06291-2",
+      "takeaway": "Flan-PaLM scored 67.6% on MedQA, yet human evaluation exposed gaps in its answers and even the medically adapted model fell short of clinicians.",
+      "pick": 7
+    },
+    {
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "authors": "Jimenez CE, Yang J, Wettig A, et al.",
+      "journal": "arXiv 2310.06770 (2023)",
+      "url": "https://arxiv.org/abs/2310.06770",
+      "takeaway": "On the initial SWE-bench test of 2,294 real GitHub issues, the best model evaluated resolved only 1.96% of cases.",
+      "pick": 8
+    },
+    {
+      "title": "Mpox in people with advanced HIV infection: a global case series",
+      "authors": "Mitjà O, Alemany A, Marks M, et al.",
+      "journal": "Lancet. 2023;401(10380):939-949.",
+      "url": "https://doi.org/10.1016/s0140-6736(23)00273-8",
+      "takeaway": "A multinational case series identified a severe, often necrotizing form of mpox concentrated in people with advanced HIV and very low CD4 counts.",
+      "pick": 9
+    },
+    {
+      "title": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+      "authors": "Hao Y, Stuart T, Kowalski MH, et al.",
+      "journal": "Nat Biotechnol. 2024;42(2):293-304.",
+      "url": "https://doi.org/10.1038/s41587-023-01767-y",
+      "takeaway": "A dictionary-learning approach aligned single-cell datasets measured with different technologies while preserving biological variation across modalities.",
+      "pick": 10
+    }
+  ],
+  "2022": [
+    {
+      "title": "Vaccination induces HIV broadly neutralizing antibody precursors in humans",
+      "authors": "Leggat DJ, Cohen KW, Willis JR, et al.",
+      "journal": "Science. 2022;378(6623):eadd6502.",
+      "url": "https://doi.org/10.1126/science.add6502",
+      "takeaway": "A first-in-human vaccine activated the desired precursors of broadly neutralizing HIV antibodies in 97% of recipients.",
+      "pick": 1
+    },
+    {
+      "title": "Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis",
+      "authors": "Antimicrobial Resistance Collaborators.",
+      "journal": "Lancet. 2022;399(10325):629-655.",
+      "url": "https://doi.org/10.1016/s0140-6736(21)02724-0",
+      "takeaway": "The investigators estimated that bacterial drug resistance directly caused 1.27 million deaths worldwide in 2019.",
+      "pick": 2
+    },
+    {
+      "title": "Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis",
+      "authors": "Bjornevik K, Cortese M, Healy BC, et al.",
+      "journal": "Science. 2022;375(6578):296-301.",
+      "url": "https://doi.org/10.1126/science.abj8222",
+      "takeaway": "In a large military cohort, the risk of multiple sclerosis rose 32-fold after Epstein–Barr virus infection.",
+      "pick": 3
+    },
+    {
+      "title": "The complete sequence of a human genome",
+      "authors": "Nurk S, Koren S, Rhie A, et al.",
+      "journal": "Science. 2022;376(6588):44-53.",
+      "url": "https://doi.org/10.1126/science.abj6987",
+      "takeaway": "A gapless assembly of the autosomes and X chromosome filled in nearly 200 million bases missing from earlier human genome references.",
+      "pick": 4
+    },
+    {
+      "title": "CAR T cells produced in vivo to treat cardiac injury",
+      "authors": "Rurik JG, Tombácz I, Yadegari A, et al.",
+      "journal": "Science. 2022;375(6576):91-96.",
+      "url": "https://doi.org/10.1126/science.abm0594",
+      "takeaway": "In mice, transient mRNA delivery generated CAR T cells inside the body that reduced cardiac fibrosis and improved heart function.",
+      "pick": 5
+    },
+    {
+      "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study",
+      "authors": "Watson OJ, Barnsley G, Toor J, et al.",
+      "journal": "Lancet Infect Dis. 2022;22(9):1293-1302.",
+      "url": "https://doi.org/10.1016/s1473-3099(22)00320-6",
+      "takeaway": "Using excess mortality estimates, a global model attributed 19.8 million deaths averted to the first year of COVID-19 vaccination.",
+      "pick": 6
+    },
+    {
+      "title": "Cabotegravir for the prevention of HIV-1 in women: results from HPTN 084, a phase 3, randomised clinical trial",
+      "authors": "Delany-Moretlwe S, Hughes JP, Bock P, et al.",
+      "journal": "Lancet. 2022;399(10337):1779-1789.",
+      "url": "https://doi.org/10.1016/s0140-6736(22)00538-4",
+      "takeaway": "Long-acting injectable cabotegravir prevented more HIV infections than daily oral prophylaxis among women in sub-Saharan Africa.",
+      "pick": 7
+    },
+    {
+      "title": "A multivalent nucleoside-modified mRNA vaccine against all known influenza virus subtypes",
+      "authors": "Arevalo CP, Bolton MJ, Le Sage V, et al.",
+      "journal": "Science. 2022;378(6622):899-904.",
+      "url": "https://doi.org/10.1126/science.abm0271",
+      "takeaway": "In mice and ferrets, a multivalent mRNA vaccine elicited antibodies against all 20 encoded influenza A subtype and B lineage antigens.",
+      "pick": 8
+    },
+    {
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "authors": "Wei J, Wang X, Schuurmans D, et al.",
+      "journal": "arXiv 2201.11903 (2022)",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "takeaway": "Worked examples that included intermediate reasoning steps improved large language models on arithmetic, commonsense and symbolic reasoning tests.",
+      "pick": 9
+    },
+    {
+      "title": "Robust deep learning-based protein sequence design using ProteinMPNN",
+      "authors": "Dauparas J, Anishchenko I, Bennett N, et al.",
+      "journal": "Science. 2022;378(6615):49-56.",
+      "url": "https://doi.org/10.1126/science.add2187",
+      "takeaway": "ProteinMPNN recovered 52.4% of native amino acids in a structural benchmark versus 32.9% for Rosetta and produced experimentally validated designs.",
+      "pick": 10
+    }
+  ],
+  "2021": [
+    {
+      "title": "Sphingobacterium phlebotomi sp. nov., a new member of family Sphingobacteriaceae isolated from sand fly rearing substrate",
+      "authors": "Kakumanu ML, Marayati BF, Wada-Katsumata A, et al.",
+      "journal": "Int J Syst Evol Microbiol. 2021;71(5):004809.",
+      "url": "https://doi.org/10.1099/ijsem.0.004809",
+      "takeaway": "Genomic and phenotypic evidence identified a previously undescribed bacterial species in sand fly rearing material, named Sphingobacterium phlebotomi.",
+      "contribution": "Coauthor · #2"
+    },
+    {
+      "title": "Prolonged ethanol exposure modulates constitutive internalization and recycling of 5-HT1A receptors",
+      "authors": "Wang S, Liu H, Roberts JB, Wiley AP, Marayati BF, et al.",
+      "journal": "J Neurochem. 2022;160(4):469-481.",
+      "url": "https://doi.org/10.1111/jnc.15564",
+      "takeaway": "Prolonged ethanol exposure altered both the trafficking of serotonin 5-HT1A receptors and the mechanism cells use to internalize them.",
+      "contribution": "Coauthor · #5"
+    },
+    {
+      "title": "Highly accurate protein structure prediction with AlphaFold",
+      "authors": "Jumper J, Evans R, Pritzel A, et al.",
+      "journal": "Nature. 2021;596(7873):583-589.",
+      "url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "takeaway": "In the blind CASP14 competition, AlphaFold predicted many protein structures with accuracy comparable to experimental measurements.",
+      "pick": 1
+    },
+    {
+      "title": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis",
+      "authors": "Gillmore JD, Gane E, Taubel J, et al.",
+      "journal": "N Engl J Med. 2021;385(6):493-502.",
+      "url": "https://doi.org/10.1056/nejmoa2107454",
+      "takeaway": "In six patients with transthyretin amyloidosis, the higher dose of an in-body CRISPR treatment reduced serum transthyretin by an average of 87% at day 28.",
+      "pick": 2
+    },
+    {
+      "title": "Cabotegravir for HIV Prevention in Cisgender Men and Transgender Women",
+      "authors": "Landovitz RJ, Donnell D, Clement ME, et al.",
+      "journal": "N Engl J Med. 2021;385(7):595-608.",
+      "url": "https://doi.org/10.1056/nejmoa2101016",
+      "takeaway": "Long-acting cabotegravir reduced HIV incidence by about two-thirds compared with daily oral prophylaxis among cisgender men and transgender women who have sex with men.",
+      "pick": 3
+    },
+    {
+      "title": "SARS-CoV-2 mRNA vaccines induce persistent human germinal centre responses",
+      "authors": "Turner JS, O'Halloran JA, Kalaidina E, et al.",
+      "journal": "Nature. 2021;596(7870):109-113.",
+      "url": "https://doi.org/10.1038/s41586-021-03738-2",
+      "takeaway": "Lymph node samples showed that SARS-CoV-2 mRNA vaccination sustained germinal centers where B cells refine antibody responses.",
+      "pick": 4
+    },
+    {
+      "title": "Two Randomized Trials of Neutralizing Antibodies to Prevent HIV-1 Acquisition",
+      "authors": "Corey L, Gilbert PB, Juraska M, et al.",
+      "journal": "N Engl J Med. 2021;384(11):1003-1014.",
+      "url": "https://doi.org/10.1056/nejmoa2031738",
+      "takeaway": "VRC01 infusions did not significantly prevent HIV overall but protected against viruses highly sensitive to the antibody.",
+      "pick": 5
+    },
+    {
+      "title": "Neutralizing antibody levels are highly predictive of immune protection from symptomatic SARS-CoV-2 infection",
+      "authors": "Khoury DS, Cromer D, Reynaldi A, et al.",
+      "journal": "Nat Med. 2021;27(7):1205-1211.",
+      "url": "https://doi.org/10.1038/s41591-021-01377-8",
+      "takeaway": "Across vaccines and convalescent cohorts, neutralizing antibody levels predicted protection against symptomatic COVID-19.",
+      "pick": 6
+    },
+    {
+      "title": "BNT162b2 mRNA Covid-19 Vaccine in a Nationwide Mass Vaccination Setting",
+      "authors": "Dagan N, Barda N, Kepten E, et al.",
+      "journal": "N Engl J Med. 2021;384(15):1412-1423.",
+      "url": "https://doi.org/10.1056/nejmoa2101765",
+      "takeaway": "In a large matched Israeli study, two BNT162b2 doses showed an estimated 94% effectiveness against symptomatic COVID-19 shortly after vaccination.",
+      "pick": 7
+    },
+    {
+      "title": "Evaluating Large Language Models Trained on Code",
+      "authors": "Chen M, Tworek J, Jun H, et al.",
+      "journal": "arXiv 2107.03374 (2021)",
+      "url": "https://arxiv.org/abs/2107.03374",
+      "takeaway": "Codex solved 28.8% of HumanEval coding problems on a single attempt and 70.2% with 100 samples per problem.",
+      "pick": 8
+    },
+    {
+      "title": "Integrated analysis of multimodal single-cell data",
+      "authors": "Hao Y, Hao S, Andersen-Nissen E, et al.",
+      "journal": "Cell. 2021;184(13):3573-3587.e29.",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.048",
+      "takeaway": "Weighted nearest neighbors combined RNA and protein measurements while allowing the more informative measurement to vary from cell to cell.",
+      "pick": 9
+    },
+    {
+      "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
+      "authors": "Baek M, DiMaio F, Anishchenko I, et al.",
+      "journal": "Science. 2021;373(6557):871-876.",
+      "url": "https://doi.org/10.1126/science.abj8754",
+      "takeaway": "RoseTTAFold used information from sequences, residue relationships and three-dimensional coordinates together to predict proteins and their interactions.",
+      "pick": 10
+    }
+  ],
+  "2020": [
+    {
+      "title": "The Catalytic-Dependent and -Independent Roles of Lsd1 and Lsd2 Lysine Demethylases in Heterochromatin Formation in Schizosaccharomyces pombe",
+      "authors": "Marayati BF, Tucker JF, Cerda DA, et al.",
+      "journal": "Cells. 2020;9(4):E955.",
+      "url": "https://doi.org/10.3390/cells9040955",
+      "takeaway": "Lsd1 and Lsd2 helped silence heterochromatin in fission yeast through functions that extend beyond their catalytic activity.",
+      "contribution": "First author"
+    },
+    {
+      "title": "Horizontal distribution affects the vertical distribution of native and invasive container-inhabiting Aedes mosquitoes within an urban landscape",
+      "authors": "Schwarz M, Byrd BD, Marayati BF, et al.",
+      "journal": "J Vector Ecol. 2020;45(1):16-24.",
+      "url": "https://doi.org/10.1111/jvec.12369",
+      "takeaway": "Mosquitoes laid eggs at different heights depending on the surrounding habitat, showing why a single sampling height can miss ecological variation.",
+      "contribution": "Coauthor · #3"
+    },
+    {
+      "title": "Oviposition-Site Selection of Phlebotomus papatasi (Diptera: Psychodidae) Sand Flies: Attraction to Bacterial Isolates From an Attractive Rearing Medium",
+      "authors": "Kakumanu ML, Marayati BF, Schal C, et al.",
+      "journal": "J Med Entomol. 2021;58(2):518-527.",
+      "url": "https://doi.org/10.1093/jme/tjaa198",
+      "takeaway": "Bacteria isolated from sand fly rearing material influenced where females chose to lay eggs, with attraction varying by isolate and concentration.",
+      "contribution": "Coauthor · #2"
+    },
+    {
+      "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+      "authors": "Polack FP, Thomas SJ, Kitchin N, et al.",
+      "journal": "N Engl J Med. 2020;383(27):2603-2615.",
+      "url": "https://doi.org/10.1056/nejmoa2034577",
+      "takeaway": "Two doses of BNT162b2 showed 95% efficacy against symptomatic COVID-19 in the original randomized trial.",
+      "pick": 1
+    },
+    {
+      "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+      "authors": "Baden LR, El Sahly HM, Essink B, et al.",
+      "journal": "N Engl J Med. 2021;384(5):403-416.",
+      "url": "https://doi.org/10.1056/nejmoa2035389",
+      "takeaway": "The mRNA-1273 trial found 94.1% efficacy against symptomatic COVID-19, with all 30 severe cases in the placebo group.",
+      "pick": 2
+    },
+    {
+      "title": "A Novel Coronavirus from Patients with Pneumonia in China, 2019",
+      "authors": "Zhu N, Zhang D, Wang W, et al.",
+      "journal": "N Engl J Med. 2020;382(8):727-733.",
+      "url": "https://doi.org/10.1056/nejmoa2001017",
+      "takeaway": "Investigators identified a previously unknown coronavirus in samples from patients with pneumonia in Wuhan.",
+      "pick": 3
+    },
+    {
+      "title": "Dexamethasone in Hospitalized Patients with Covid-19",
+      "authors": "RECOVERY Collaborative Group, Horby P, Lim WS, et al.",
+      "journal": "N Engl J Med. 2021;384(8):693-704.",
+      "url": "https://doi.org/10.1056/nejmoa2021436",
+      "takeaway": "Dexamethasone reduced 28-day mortality among hospitalized COVID-19 patients receiving oxygen or mechanical ventilation, with no demonstrated benefit in those receiving neither.",
+      "pick": 4
+    },
+    {
+      "title": "Cryo-EM structure of the 2019-nCoV spike in the prefusion conformation",
+      "authors": "Wrapp D, Wang N, Corbett KS, et al.",
+      "journal": "Science. 2020;367(6483):1260-1263.",
+      "url": "https://doi.org/10.1126/science.abb2507",
+      "takeaway": "The prefusion spike structure revealed an exposed receptor-binding domain and provided a structural reference for vaccines and antibody research.",
+      "pick": 5
+    },
+    {
+      "title": "CRISPR-Cas9 Gene Editing for Sickle Cell Disease and β-Thalassemia",
+      "authors": "Frangoul H, Altshuler D, Cappellini MD, et al.",
+      "journal": "N Engl J Med. 2021;384(3):252-260.",
+      "url": "https://doi.org/10.1056/nejmoa2031054",
+      "takeaway": "The first two patients treated with edited blood stem cells achieved transfusion independence for β-thalassemia or freedom from vaso-occlusive episodes for sickle cell disease during follow-up.",
+      "pick": 6
+    },
+    {
+      "title": "Selective organ targeting (SORT) nanoparticles for tissue-specific mRNA delivery and CRISPR-Cas gene editing",
+      "authors": "Cheng Q, Wei T, Farbiak L, et al.",
+      "journal": "Nat Nanotechnol. 2020;15(4):313-320.",
+      "url": "https://doi.org/10.1038/s41565-020-0669-6",
+      "takeaway": "In mice, changing nanoparticle composition redirected RNA delivery among organs, widening the range of tissues accessible to RNA therapies.",
+      "pick": 7
+    },
+    {
+      "title": "Measuring Massive Multitask Language Understanding",
+      "authors": "Hendrycks D, Burns C, Basart S, et al.",
+      "journal": "arXiv 2009.03300 (2020)",
+      "url": "https://arxiv.org/abs/2009.03300",
+      "takeaway": "MMLU tested 57 subjects and exposed large gaps in accuracy across disciplines as well as poor calibration of model confidence.",
+      "pick": 8
+    },
+    {
+      "title": "A Deep Learning Approach to Antibiotic Discovery",
+      "authors": "Stokes JM, Yang K, Swanson K, et al.",
+      "journal": "Cell. 2020;180(4):688-702.e13.",
+      "url": "https://doi.org/10.1016/j.cell.2020.01.021",
+      "takeaway": "A neural network identified halicin as an antibiotic candidate that worked against a broad range of bacteria and in mouse infection models.",
+      "pick": 9
+    },
+    {
+      "title": "SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor",
+      "authors": "Hoffmann M, Kleine-Weber H, Schroeder S, et al.",
+      "journal": "Cell. 2020;181(2):271-280.e8.",
+      "url": "https://doi.org/10.1016/j.cell.2020.02.052",
+      "takeaway": "Laboratory studies established that SARS-CoV-2 uses the ACE2 receptor and the host protease TMPRSS2 for cell entry.",
+      "pick": 10
+    }
+  ],
+  "2019": [
+    {
+      "title": "A Deep-sequencing-assisted, Spontaneous Suppressor Screen in the Fission Yeast Schizosaccharomyces pombe",
+      "authors": "Marayati BF, Pease JB, Zhang K.",
+      "journal": "J Vis Exp. 2019;(145):e59133.",
+      "url": "https://doi.org/10.3791/59133",
+      "takeaway": "Combining spontaneous suppressor screening with deep sequencing exposed unexpected genetic interactions linking nuclear RNA transport to genome stability.",
+      "contribution": "First author"
+    },
+    {
+      "title": "Search-and-replace genome editing without double-strand breaks or donor DNA",
+      "authors": "Anzalone AV, Randolph PB, Davis JR, et al.",
+      "journal": "Nature. 2019;576(7785):149-157.",
+      "url": "https://doi.org/10.1038/s41586-019-1711-4",
+      "takeaway": "Prime editing enabled targeted insertions, deletions and all twelve types of single-base substitution without requiring double-strand DNA breaks.",
+      "pick": 1
+    },
+    {
+      "title": "Risk of HIV transmission through condomless sex in serodifferent gay couples with the HIV-positive partner taking suppressive antiretroviral therapy (PARTNER): final results of a multicentre, prospective, observational study",
+      "authors": "Rodger AJ, Cambiano V, Bruun T, et al.",
+      "journal": "Lancet. 2019;393(10189):2428-2438.",
+      "url": "https://doi.org/10.1016/s0140-6736(19)30418-0",
+      "takeaway": "Researchers found no linked HIV transmissions in gay couples reporting more than 76,000 condomless sex acts while the partner with HIV was virally suppressed.",
+      "pick": 2
+    },
+    {
+      "title": "A Randomized, Controlled Trial of Ebola Virus Disease Therapeutics",
+      "authors": "Mulangu S, Dodd LE, Davey RT, et al.",
+      "journal": "N Engl J Med. 2019;381(24):2293-2303.",
+      "url": "https://doi.org/10.1056/nejmoa1910993",
+      "takeaway": "In a randomized Ebola trial, patients receiving either of two antibody therapies had lower 28-day mortality than those receiving ZMapp.",
+      "pick": 3
+    },
+    {
+      "title": "Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens",
+      "authors": "Mina MJ, Kula T, Leng Y, et al.",
+      "journal": "Science. 2019;366(6465):599-606.",
+      "url": "https://doi.org/10.1126/science.aay6485",
+      "takeaway": "Children who recovered from measles had lost recognition of 11% to 73% of their prior antibody repertoire, revealing a lasting cost of infection.",
+      "pick": 4
+    },
+    {
+      "title": "Final Analysis of a Trial of M72/AS01E Vaccine to Prevent Tuberculosis",
+      "authors": "Tait DR, Hatherill M, Van Der Meeren O, et al.",
+      "journal": "N Engl J Med. 2019;381(25):2429-2439.",
+      "url": "https://doi.org/10.1056/nejmoa1909953",
+      "takeaway": "M72/AS01E reduced progression to pulmonary tuberculosis by about half over three years in adults already infected with the bacterium.",
+      "pick": 5
+    },
+    {
+      "title": "mRNA vaccines against H10N8 and H7N9 influenza viruses of pandemic potential are immunogenic and well tolerated in healthy adults in phase 1 randomized clinical trials",
+      "authors": "Feldman RA, Fuhr R, Smolenov I, et al.",
+      "journal": "Vaccine. 2019;37(25):3326-3334.",
+      "url": "https://doi.org/10.1016/j.vaccine.2019.04.074",
+      "takeaway": "Early human trials of two mRNA influenza vaccines elicited strong antibody responses against H10N8 and H7N9.",
+      "pick": 6
+    },
+    {
+      "title": "Optimization of Lipid Nanoparticles for Intramuscular Administration of mRNA Vaccines",
+      "authors": "Hassett KJ, Benenato KE, Jacquinet E, et al.",
+      "journal": "Mol Ther Nucleic Acids. 2019;15:1-11.",
+      "url": "https://doi.org/10.1016/j.omtn.2019.01.013",
+      "takeaway": "In preclinical vaccine studies, stronger innate stimulation from delivery lipids did not reliably predict a stronger adaptive immune response.",
+      "pick": 7
+    },
+    {
+      "title": "Predicting Splicing from Primary Sequence with Deep Learning",
+      "authors": "Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, et al.",
+      "journal": "Cell. 2019;176(3):535-548.e24.",
+      "url": "https://doi.org/10.1016/j.cell.2018.12.015",
+      "takeaway": "SpliceAI predicted splice sites from sequence and implicated previously overlooked noncoding variants in rare genetic disease.",
+      "pick": 8
+    },
+    {
+      "title": "Comprehensive Integration of Single-Cell Data",
+      "authors": "Stuart T, Butler A, Hoffman P, et al.",
+      "journal": "Cell. 2019;177(7):1888-1902.e21.",
+      "url": "https://doi.org/10.1016/j.cell.2019.05.031",
+      "takeaway": "Seurat used shared cellular features to integrate single-cell datasets across technologies and connect RNA measurements with other molecular readouts.",
+      "pick": 9
+    },
+    {
+      "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+      "authors": "Wang A, Pruksachatkun Y, Nangia N, et al.",
+      "journal": "arXiv 1905.00537 (2019)",
+      "url": "https://arxiv.org/abs/1905.00537",
+      "takeaway": "After models surpassed nonexpert humans on GLUE, SuperGLUE introduced harder tasks and a common toolkit to measure further progress.",
+      "pick": 10
+    }
+  ],
+  "2018": [
+    {
+      "title": "Loss of Elongation-Like Factor 1 Spontaneously Induces Diverse, RNase H-Related Suppressor Mutations in Schizosaccharomyces pombe",
+      "authors": "Marayati BF, Drayton AL, Tucker JF, et al.",
+      "journal": "Genetics. 2018;209(4):967-981.",
+      "url": "https://doi.org/10.1534/genetics.118.301055",
+      "takeaway": "Fission yeast cells lacking Elf1 rapidly acquired suppressor mutations, and RNase H activity changed how quickly their growth recovered.",
+      "contribution": "First author"
+    },
+    {
+      "title": "Patisiran, an RNAi Therapeutic, for Hereditary Transthyretin Amyloidosis",
+      "authors": "Adams D, Gonzalez-Duarte A, O'Riordan WD, et al.",
+      "journal": "N Engl J Med. 2018;379(1):11-21.",
+      "url": "https://doi.org/10.1056/nejmoa1716153",
+      "takeaway": "Patisiran improved neuropathy and quality of life compared with placebo in patients with hereditary transthyretin amyloidosis.",
+      "pick": 1
+    },
+    {
+      "title": "RNA velocity of single cells",
+      "authors": "La Manno G, Soldatov R, Zeisel A, et al.",
+      "journal": "Nature. 2018;560(7719):494-498.",
+      "url": "https://doi.org/10.1038/s41586-018-0414-6",
+      "takeaway": "Comparing unspliced and mature RNA let researchers infer the direction in which individual cells were changing from a snapshot of gene expression.",
+      "pick": 2
+    },
+    {
+      "title": "Combination therapy with anti-HIV-1 antibodies maintains viral suppression",
+      "authors": "Mendoza P, Gruell H, Nogueira L, et al.",
+      "journal": "Nature. 2018;561(7724):479-484.",
+      "url": "https://doi.org/10.1038/s41586-018-0531-2",
+      "takeaway": "Two broadly neutralizing antibodies maintained HIV suppression during treatment interruption in participants whose viruses were sensitive to both antibodies.",
+      "pick": 3
+    },
+    {
+      "title": "Nucleoside-modified mRNA vaccines induce potent T follicular helper and germinal center B cell responses",
+      "authors": "Pardi N, Hogan MJ, Naradikian MS, et al.",
+      "journal": "J Exp Med. 2018;215(6):1571-1588.",
+      "url": "https://doi.org/10.1084/jem.20171450",
+      "takeaway": "Modified mRNA vaccines induced strong follicular helper T-cell responses and durable high-affinity antibody responses in animal models.",
+      "pick": 4
+    },
+    {
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "authors": "Devlin J, Chang M, Lee K, et al.",
+      "journal": "arXiv 1810.04805 (2018)",
+      "url": "https://arxiv.org/abs/1810.04805",
+      "takeaway": "BERT learned from both sides of a word during pretraining and set new records across eleven language tasks with limited task-specific changes.",
+      "pick": 5
+    },
+    {
+      "title": "Recognition of RNA N⁶-methyladenosine by IGF2BP proteins enhances mRNA stability and translation",
+      "authors": "Huang H, Weng H, Sun W, et al.",
+      "journal": "Nat Cell Biol. 2018;20(3):285-295.",
+      "url": "https://doi.org/10.1038/s41556-018-0045-z",
+      "takeaway": "IGF2BP proteins recognized m⁶A-marked transcripts and increased their stability and translation, showing that the same mark can have different effects depending on its reader.",
+      "pick": 6
+    },
+    {
+      "title": "Neoantigen vaccine generates intratumoral T cell responses in phase Ib glioblastoma trial",
+      "authors": "Keskin DB, Anandappa AJ, Sun J, et al.",
+      "journal": "Nature. 2019;565(7738):234-239.",
+      "url": "https://doi.org/10.1038/s41586-018-0792-9",
+      "takeaway": "Personalized glioblastoma vaccination elicited tumor-specific T cells in patients who did not receive dexamethasone, with evidence that these cells entered tumors.",
+      "pick": 7
+    },
+    {
+      "title": "CRISPR-Cas12a target binding unleashes indiscriminate single-stranded DNase activity",
+      "authors": "Chen JS, Ma E, Harrington LB, et al.",
+      "journal": "Science. 2018;360(6387):436-439.",
+      "url": "https://doi.org/10.1126/science.aar6245",
+      "takeaway": "Researchers turned a target-triggered activity of Cas12a into a sensitive DNA detection method.",
+      "pick": 8
+    },
+    {
+      "title": "Clinically applicable deep learning for diagnosis and referral in retinal disease",
+      "authors": "De Fauw J, Ledsam JR, Romera-Paredes B, et al.",
+      "journal": "Nat Med. 2018;24(9):1342-1350.",
+      "url": "https://doi.org/10.1038/s41591-018-0107-6",
+      "takeaway": "A deep learning system matched expert referral decisions for a range of retinal conditions using three-dimensional eye scans.",
+      "pick": 9
+    },
+    {
+      "title": "Integrating single-cell transcriptomic data across different conditions, technologies, and species",
+      "authors": "Butler A, Hoffman P, Smibert P, et al.",
+      "journal": "Nat Biotechnol. 2018;36(5):411-420.",
+      "url": "https://doi.org/10.1038/nbt.4096",
+      "takeaway": "Shared patterns of gene expression helped align single-cell measurements across experiments, species and technologies.",
+      "pick": 10
+    }
+  ],
+  "2017": [
+    {
+      "title": "Attention Is All You Need",
+      "authors": "Vaswani A, Shazeer N, Parmar N, et al.",
+      "journal": "arXiv 1706.03762 (2017)",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "takeaway": "The Transformer replaced recurrence and convolution with attention, improving translation quality while making training easier to parallelize.",
+      "pick": 1
+    },
+    {
+      "title": "Personalized RNA mutanome vaccines mobilize poly-specific therapeutic immunity against cancer",
+      "authors": "Sahin U, Derhovanessian E, Miller M, et al.",
+      "journal": "Nature. 2017;547(7662):222-226.",
+      "url": "https://doi.org/10.1038/nature23003",
+      "takeaway": "Personalized RNA vaccines generated T-cell responses against multiple mutations in individual patients’ melanomas.",
+      "pick": 2
+    },
+    {
+      "title": "Zika virus protection by a single low-dose nucleoside-modified mRNA vaccination",
+      "authors": "Pardi N, Hogan MJ, Pelc RS, et al.",
+      "journal": "Nature. 2017;543(7644):248-251.",
+      "url": "https://doi.org/10.1038/nature21428",
+      "takeaway": "A single nucleoside-modified mRNA vaccination protected mice and monkeys against Zika virus challenge.",
+      "pick": 3
+    },
+    {
+      "title": "Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy",
+      "authors": "Finkel RS, Mercuri E, Darras BT, et al.",
+      "journal": "N Engl J Med. 2017;377(18):1723-1732.",
+      "url": "https://doi.org/10.1056/nejmoa1702752",
+      "takeaway": "Infants with spinal muscular atrophy who received nusinersen were more likely to reach motor milestones and survive without permanent ventilation.",
+      "pick": 4
+    },
+    {
+      "title": "Programmable base editing of A•T to G•C in genomic DNA without DNA cleavage",
+      "authors": "Gaudelli NM, Komor AC, Rees HA, et al.",
+      "journal": "Nature. 2017;551(7681):464-471.",
+      "url": "https://doi.org/10.1038/nature24644",
+      "takeaway": "Adenine base editors converted A–T base pairs to G–C in cells without requiring a double-strand DNA break.",
+      "pick": 5
+    },
+    {
+      "title": "Nucleic acid detection with CRISPR-Cas13a/C2c2",
+      "authors": "Gootenberg JS, Abudayyeh OO, Lee JW, et al.",
+      "journal": "Science. 2017;356(6336):438-442.",
+      "url": "https://doi.org/10.1126/science.aam9321",
+      "takeaway": "SHERLOCK used CRISPR-associated RNA detection to distinguish closely related viral sequences and identify mutations with high sensitivity.",
+      "pick": 6
+    },
+    {
+      "title": "An immunogenic personal neoantigen vaccine for patients with melanoma",
+      "authors": "Ott PA, Hu Z, Keskin DB, et al.",
+      "journal": "Nature. 2017;547(7662):217-221.",
+      "url": "https://doi.org/10.1038/nature22991",
+      "takeaway": "Vaccines tailored to individual melanoma mutations elicited T cells that recognized multiple tumor-specific targets in six patients.",
+      "pick": 7
+    },
+    {
+      "title": "Lactobacillus-Deficient Cervicovaginal Bacterial Communities Are Associated with Increased HIV Acquisition in Young South African Women",
+      "authors": "Gosmann C, Anahtar MN, Handley SA, et al.",
+      "journal": "Immunity. 2017;46(1):29-37.",
+      "url": "https://doi.org/10.1016/j.immuni.2016.12.013",
+      "takeaway": "In a South African cohort, women with certain Lactobacillus-poor vaginal bacterial communities had more than four times the HIV acquisition risk of those with Lactobacillus crispatus-dominated communities.",
+      "pick": 8
+    },
+    {
+      "title": "Dermatologist-level classification of skin cancer with deep neural networks",
+      "authors": "Esteva A, Kuprel B, Novoa RA, et al.",
+      "journal": "Nature. 2017;542(7639):115-118.",
+      "url": "https://doi.org/10.1038/nature21056",
+      "takeaway": "A neural network matched dermatologists on two skin cancer image classification tasks using biopsy-confirmed test cases.",
+      "pick": 9
+    },
+    {
+      "title": "Global burden of disease of HIV-associated cryptococcal meningitis: an updated analysis",
+      "authors": "Rajasingham R, Smith RM, Park BJ, et al.",
+      "journal": "Lancet Infect Dis. 2017;17(8):873-881.",
+      "url": "https://doi.org/10.1016/s1473-3099(17)30243-8",
+      "takeaway": "A global analysis attributed an estimated 15% of AIDS-related deaths to cryptococcal meningitis.",
+      "pick": 10
+    }
+  ],
+  "2016": [
+    {
+      "title": "The fission yeast MTREC and EJC orthologs ensure the maturation of meiotic transcripts during meiosis",
+      "authors": "Marayati BF, Hoskins V, Boger RW, et al.",
+      "journal": "RNA. 2016;22(9):1349-1359.",
+      "url": "https://doi.org/10.1261/rna.055608.115",
+      "takeaway": "In fission yeast, loss of MTREC or exon junction complex components impaired meiotic RNA maturation and reduced the abundance of meiotic transcripts.",
+      "contribution": "First author"
+    },
+    {
+      "title": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+      "authors": "Komor AC, Kim YB, Packer MS, et al.",
+      "journal": "Nature. 2016;533(7603):420-424.",
+      "url": "https://doi.org/10.1038/nature17946",
+      "takeaway": "A cytosine base editor changed individual DNA letters in cells without relying on double-strand breaks or a donor DNA template.",
+      "pick": 1
+    },
+    {
+      "title": "Systemic RNA delivery to dendritic cells exploits antiviral defence for cancer immunotherapy",
+      "authors": "Kranz LM, Diken M, Haas H, et al.",
+      "journal": "Nature. 2016;534(7607):396-401.",
+      "url": "https://doi.org/10.1038/nature18300",
+      "takeaway": "Systemic RNA vaccination induced antigen-specific T cells in the first three melanoma patients treated at a low dose.",
+      "pick": 2
+    },
+    {
+      "title": "Antiretroviral Therapy for the Prevention of HIV-1 Transmission",
+      "authors": "Cohen MS, Chen YQ, McCauley M, et al.",
+      "journal": "N Engl J Med. 2016;375(9):830-839.",
+      "url": "https://doi.org/10.1056/nejmoa1600693",
+      "takeaway": "Long-term HPTN 052 follow-up found 93% fewer linked transmissions with early HIV treatment and none during stable viral suppression.",
+      "pick": 3
+    },
+    {
+      "title": "Efficacy and effectiveness of an rVSV-vectored vaccine in preventing Ebola virus disease: final results from the Guinea ring vaccination, open-label, cluster-randomised trial (Ebola Ça Suffit!)",
+      "authors": "Henao-Restrepo AM, Camacho A, Longini IM, et al.",
+      "journal": "Lancet. 2017;389(10068):505-518.",
+      "url": "https://doi.org/10.1016/s0140-6736(16)32621-6",
+      "takeaway": "The Guinea ring vaccination trial recorded no Ebola cases starting ten days after randomization in immediately vaccinated participants.",
+      "pick": 4
+    },
+    {
+      "title": "Zika Virus Infection in Pregnant Women in Rio de Janeiro",
+      "authors": "Brasil P, Pereira JP, Moreira ME, et al.",
+      "journal": "N Engl J Med. 2016;375(24):2321-2334.",
+      "url": "https://doi.org/10.1056/nejmoa1602412",
+      "takeaway": "Even mild maternal Zika infection was associated with serious adverse fetal outcomes in a prospective Brazilian cohort.",
+      "pick": 5
+    },
+    {
+      "title": "Real-time, portable genome sequencing for Ebola surveillance",
+      "authors": "Quick J, Loman NJ, Duraffour S, et al.",
+      "journal": "Nature. 2016;530(7589):228-232.",
+      "url": "https://doi.org/10.1038/nature16996",
+      "takeaway": "Portable sequencing during the Ebola outbreak in Guinea made it possible to track viral lineages close to where cases occurred.",
+      "pick": 6
+    },
+    {
+      "title": "Mastering the game of Go with deep neural networks and tree search",
+      "authors": "Silver D, Huang A, Maddison CJ, et al.",
+      "journal": "Nature. 2016;529(7587):484-489.",
+      "url": "https://doi.org/10.1038/nature16961",
+      "takeaway": "AlphaGo combined neural networks with tree search to beat the European Go champion five games to zero.",
+      "pick": 7
+    },
+    {
+      "title": "Development and Validation of a Deep Learning Algorithm for Detection of Diabetic Retinopathy in Retinal Fundus Photographs",
+      "authors": "Gulshan V, Peng L, Coram M, et al.",
+      "journal": "JAMA. 2016;316(22):2402-2410.",
+      "url": "https://doi.org/10.1001/jama.2016.17216",
+      "takeaway": "A retinal image classifier achieved high sensitivity and specificity for referable diabetic retinopathy on two independent validation sets.",
+      "pick": 8
+    },
+    {
+      "title": "Near-optimal probabilistic RNA-seq quantification",
+      "authors": "Bray NL, Pimentel H, Melsted P, et al.",
+      "journal": "Nat Biotechnol. 2016;34(5):525-527.",
+      "url": "https://doi.org/10.1038/nbt.3519",
+      "takeaway": "Kallisto estimated transcript abundance without aligning every base of every read, greatly accelerating RNA sequencing analysis.",
+      "pick": 9
+    },
+    {
+      "title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+      "authors": "Rajpurkar P, Zhang J, Lopyrev K, et al.",
+      "journal": "arXiv 1606.05250 (2016)",
+      "url": "https://arxiv.org/abs/1606.05250",
+      "takeaway": "SQuAD paired more than 100,000 questions with passages and showed how far machine reading systems still lagged behind humans.",
+      "pick": 10
+    }
+  ],
+  "2015": [
+    {
+      "title": "Attraction and oviposition preferences of Phlebotomus papatasi (Diptera: Psychodidae), vector of Old-World cutaneous leishmaniasis, to larval rearing media",
+      "authors": "Marayati BF, Schal C, Ponnusamy L, et al.",
+      "journal": "Parasit Vectors. 2015;8:663.",
+      "url": "https://doi.org/10.1186/s13071-015-1261-z",
+      "takeaway": "Gravid sand flies were most attracted to material from active larval stages, pointing to cues produced as larvae and their microbes condition the substrate.",
+      "contribution": "First author"
+    },
+    {
+      "title": "Identifying oviposition attractants from the larval rearing medium of Phlebotomus papatasi, the vector of Old World zoonotic cutaneous leishmaniasis",
+      "authors": "Marayati BF",
+      "journal": "University of North Carolina at Greensboro. 2015.",
+      "url": "https://libres.uncg.edu/ir/uncg/f/Marayati_uncg_0154M_11769.pdf",
+      "takeaway": "Some bacteria isolated from larval rearing material attracted gravid sand flies at particular concentrations, suggesting a possible basis for surveillance lures.",
+      "contribution": "Sole author"
+    },
+    {
+      "title": "N(1)-methylpseudouridine-incorporated mRNA outperforms pseudouridine-incorporated mRNA by providing enhanced protein expression and reduced immunogenicity in mammalian cell lines and mice",
+      "authors": "Andries O, Mc Cafferty S, De Smedt SC, et al.",
+      "journal": "J Control Release. 2015;217:337-344.",
+      "url": "https://doi.org/10.1016/j.jconrel.2015.08.051",
+      "takeaway": "In cells and mice, mRNA containing N¹-methylpseudouridine produced more reporter protein and less innate immune signaling than its pseudouridine counterpart.",
+      "pick": 1
+    },
+    {
+      "title": "Initiation of Antiretroviral Therapy in Early Asymptomatic HIV Infection",
+      "authors": "INSIGHT START Study Group, Lundgren JD, Babiker AG, et al.",
+      "journal": "N Engl J Med. 2015;373(9):795-807.",
+      "url": "https://doi.org/10.1056/nejmoa1506816",
+      "takeaway": "Starting antiretroviral therapy while CD4 counts were still above 500 reduced serious illness or death compared with waiting for counts to fall.",
+      "pick": 2
+    },
+    {
+      "title": "Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets",
+      "authors": "Macosko EZ, Basu A, Satija R, et al.",
+      "journal": "Cell. 2015;161(5):1202-1214.",
+      "url": "https://doi.org/10.1016/j.cell.2015.05.002",
+      "takeaway": "Drop-seq captured RNA profiles from thousands of individual cells at once and revealed distinct cell populations in the mouse retina.",
+      "pick": 3
+    },
+    {
+      "title": "Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial",
+      "authors": "RTS,S Clinical Trials Partnership.",
+      "journal": "Lancet. 2015;386(9988):31-45.",
+      "url": "https://doi.org/10.1016/s0140-6736(15)60721-8",
+      "takeaway": "The RTS,S malaria vaccine prevented substantial numbers of clinical cases in African children, with greater protection in those given a booster.",
+      "pick": 4
+    },
+    {
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": "He K, Zhang X, Ren S, et al.",
+      "journal": "arXiv 1512.03385 (2015)",
+      "url": "https://arxiv.org/abs/1512.03385",
+      "takeaway": "Learning residual changes made very deep networks easier to train and helped a 152-layer model achieve leading ImageNet performance.",
+      "pick": 5
+    },
+    {
+      "title": "Expression kinetics of nucleoside-modified mRNA delivered in lipid nanoparticles to mice by various routes",
+      "authors": "Pardi N, Tuyishime S, Muramatsu H, et al.",
+      "journal": "J Control Release. 2015;217:345-351.",
+      "url": "https://doi.org/10.1016/j.jconrel.2015.08.007",
+      "takeaway": "In mice, the route of administration strongly influenced where and for how long lipid-encapsulated modified mRNA produced protein.",
+      "pick": 6
+    },
+    {
+      "title": "On-Demand Preexposure Prophylaxis in Men at High Risk for HIV-1 Infection",
+      "authors": "Molina JM, Capitant C, Spire B, et al.",
+      "journal": "N Engl J Med. 2015;373(23):2237-2246.",
+      "url": "https://doi.org/10.1056/nejmoa1506273",
+      "takeaway": "In the IPERGAY trial, event-driven oral prophylaxis reduced HIV incidence by 86% relative to placebo among men who have sex with men.",
+      "pick": 7
+    },
+    {
+      "title": "Viraemia suppressed in HIV-1-infected humans by broadly neutralizing antibody 3BNC117",
+      "authors": "Caskey M, Klein F, Lorenzi JC, et al.",
+      "journal": "Nature. 2015;522(7557):487-491.",
+      "url": "https://doi.org/10.1038/nature14411",
+      "takeaway": "A single infusion of the broadly neutralizing antibody 3BNC117 temporarily reduced HIV levels in people with active infection.",
+      "pick": 8
+    },
+    {
+      "title": "The effect of malaria control on Plasmodium falciparum in Africa between 2000 and 2015",
+      "authors": "Bhatt S, Weiss DJ, Cameron E, et al.",
+      "journal": "Nature. 2015;526(7572):207-211.",
+      "url": "https://doi.org/10.1038/nature15535",
+      "takeaway": "Researchers estimated that malaria interventions averted hundreds of millions of cases in Africa between 2000 and 2015, with insecticide-treated nets contributing the most.",
+      "pick": 9
+    },
+    {
+      "title": "Human-level control through deep reinforcement learning",
+      "authors": "Mnih V, Kavukcuoglu K, Silver D, et al.",
+      "journal": "Nature. 2015;518(7540):529-533.",
+      "url": "https://doi.org/10.1038/nature14236",
+      "takeaway": "A single reinforcement learning system learned directly from pixels and game scores across 49 Atari games, approaching human tester performance overall.",
+      "pick": 10
+    }
+  ],
+  "2014": [
+    {
+      "title": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "authors": "Love MI, Huber W, Anders S.",
+      "journal": "Genome Biol. 2014;15(12):550.",
+      "url": "https://doi.org/10.1186/s13059-014-0550-8",
+      "takeaway": "DESeq2 stabilized estimates of variability and expression changes across genes, making small RNA sequencing studies easier to interpret.",
+      "pick": 1
+    },
+    {
+      "title": "Genomic surveillance elucidates Ebola virus origin and transmission during the 2014 outbreak",
+      "authors": "Gire SK, Goba A, Andersen KG, et al.",
+      "journal": "Science. 2014;345(6202):1369-1372.",
+      "url": "https://doi.org/10.1126/science.1259657",
+      "takeaway": "Viral genomes traced the spread of Ebola from Guinea into Sierra Leone and supported sustained human transmission during the outbreak.",
+      "pick": 2
+    },
+    {
+      "title": "Ledipasvir and sofosbuvir for untreated HCV genotype 1 infection",
+      "authors": "Afdhal N, Zeuzem S, Kwo P, et al.",
+      "journal": "N Engl J Med. 2014;370(20):1889-1898.",
+      "url": "https://doi.org/10.1056/nejmoa1402454",
+      "takeaway": "Twelve weeks of ledipasvir and sofosbuvir produced a sustained virologic response in 99% of previously untreated participants with genotype 1 hepatitis C.",
+      "pick": 3
+    },
+    {
+      "title": "Generative Adversarial Networks",
+      "authors": "Goodfellow IJ, Pouget-Abadie J, Mirza M, et al.",
+      "journal": "arXiv 1406.2661 (2014)",
+      "url": "https://arxiv.org/abs/1406.2661",
+      "takeaway": "Training a generator against a discriminator gave researchers a new way to learn the distribution of real examples and generate new ones.",
+      "pick": 4
+    },
+    {
+      "title": "The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells",
+      "authors": "Trapnell C, Cacchiarelli D, Grimsby J, et al.",
+      "journal": "Nat Biotechnol. 2014;32(4):381-386.",
+      "url": "https://doi.org/10.1038/nbt.2859",
+      "takeaway": "Monocle arranged individual cells along an inferred timeline, revealing when genes changed activity as muscle cells differentiated.",
+      "pick": 5
+    },
+    {
+      "title": "Gene editing of CCR5 in autologous CD4 T cells of persons infected with HIV",
+      "authors": "Tebas P, Stein D, Tang WW, et al.",
+      "journal": "N Engl J Med. 2014;370(10):901-910.",
+      "url": "https://doi.org/10.1056/nejmoa1300662",
+      "takeaway": "A small human study showed that patients could receive their own CCR5-edited CD4 cells and that the modified cells persisted after infusion.",
+      "pick": 6
+    },
+    {
+      "title": "Developmental pathway for potent V1V2-directed HIV-neutralizing antibodies",
+      "authors": "Doria-Rose NA, Schramm CA, Gorman J, et al.",
+      "journal": "Nature. 2014;509(7498):55-62.",
+      "url": "https://doi.org/10.1038/nature13036",
+      "takeaway": "Tracking one donor’s antibody lineage showed that potent HIV neutralization could develop with relatively few mutations after selection of a rare B-cell precursor.",
+      "pick": 7
+    },
+    {
+      "title": "Spread of artemisinin resistance in Plasmodium falciparum malaria",
+      "authors": "Ashley EA, Dhorda M, Fairhurst RM, et al.",
+      "journal": "N Engl J Med. 2014;371(5):411-423.",
+      "url": "https://doi.org/10.1056/nejmoa1314981",
+      "takeaway": "Slow parasite clearance linked to artemisinin resistance was widespread across mainland Southeast Asia.",
+      "pick": 8
+    },
+    {
+      "title": "Single-cell RNA-seq highlights intratumoral heterogeneity in primary glioblastoma",
+      "authors": "Patel AP, Tirosh I, Trombetta JJ, et al.",
+      "journal": "Science. 2014;344(6190):1396-1401.",
+      "url": "https://doi.org/10.1126/science.1254257",
+      "takeaway": "Single-cell sequencing showed that cells from one glioblastoma could display expression patterns assigned to several different tumor subtypes.",
+      "pick": 9
+    },
+    {
+      "title": "Efficacy of high-dose versus standard-dose influenza vaccine in older adults",
+      "authors": "DiazGranados CA, Dunning AJ, Kimmel M, et al.",
+      "journal": "N Engl J Med. 2014;371(7):635-645.",
+      "url": "https://doi.org/10.1056/nejmoa1315727",
+      "takeaway": "In adults aged 65 and older, high-dose influenza vaccine offered 24.2% greater relative protection against laboratory-confirmed influenza than standard-dose vaccine.",
+      "pick": 10
+    }
+  ],
+  "2013": [
+    {
+      "title": "Multiplex genome engineering using CRISPR/Cas systems",
+      "authors": "Cong L, Ran FA, Cox D, et al.",
+      "journal": "Science. 2013;339(6121):819-823.",
+      "url": "https://doi.org/10.1126/science.1231143",
+      "takeaway": "Researchers used CRISPR systems to edit several genomic sites in mammalian cells, making multiplex editing practical.",
+      "pick": 1
+    },
+    {
+      "title": "Structure-based design of a fusion glycoprotein vaccine for respiratory syncytial virus",
+      "authors": "McLellan JS, Chen M, Joyce MG, et al.",
+      "journal": "Science. 2013;342(6158):592-598.",
+      "url": "https://doi.org/10.1126/science.1243283",
+      "takeaway": "Stabilizing RSV’s fusion protein in its prefusion shape elicited potent neutralizing antibodies in mice and macaques.",
+      "pick": 2
+    },
+    {
+      "title": "Co-evolution of a broadly neutralizing HIV-1 antibody and founder virus",
+      "authors": "Liao HX, Lynch R, Zhou T, et al.",
+      "journal": "Nature. 2013;496(7446):469-476.",
+      "url": "https://doi.org/10.1038/nature12053",
+      "takeaway": "Following an HIV-infected donor over time showed how viral diversification and antibody maturation shaped one another as neutralization broadened.",
+      "pick": 3
+    },
+    {
+      "title": "N6-methyladenosine-dependent regulation of messenger RNA stability",
+      "authors": "Wang X, Lu Z, Gomez A, et al.",
+      "journal": "Nature. 2014;505(7481):117-120.",
+      "url": "https://doi.org/10.1038/nature12730",
+      "takeaway": "The m⁶A reader YTHDF2 directed methylated transcripts toward cellular sites of RNA decay, connecting this modification to mRNA lifetime.",
+      "pick": 4
+    },
+    {
+      "title": "Circular RNAs are a large class of animal RNAs with regulatory potency",
+      "authors": "Memczak S, Jens M, Elefsinioti A, et al.",
+      "journal": "Nature. 2013;495(7441):333-338.",
+      "url": "https://doi.org/10.1038/nature11928",
+      "takeaway": "Researchers identified thousands of circular RNAs with highly specific expression patterns and evidence that some regulate other RNAs.",
+      "pick": 5
+    },
+    {
+      "title": "Duodenal infusion of donor feces for recurrent Clostridium difficile",
+      "authors": "van Nood E, Vrieze A, Nieuwdorp M, et al.",
+      "journal": "N Engl J Med. 2013;368(5):407-415.",
+      "url": "https://doi.org/10.1056/nejmoa1205037",
+      "takeaway": "In a randomized trial of recurrent C. difficile infection, a single donor microbiota infusion resolved diarrhea in 81% of patients versus 31% with vancomycin alone.",
+      "pick": 6
+    },
+    {
+      "title": "The global distribution and burden of dengue",
+      "authors": "Bhatt S, Gething PW, Brady OJ, et al.",
+      "journal": "Nature. 2013;496(7446):504-507.",
+      "url": "https://doi.org/10.1038/nature12060",
+      "takeaway": "A global mapping study estimated 390 million dengue infections annually, of which about 96 million caused recognizable illness.",
+      "pick": 7
+    },
+    {
+      "title": "Replication-competent noninduced proviruses in the latent reservoir increase barrier to HIV-1 cure",
+      "authors": "Ho YC, Shan L, Hosmane NN, et al.",
+      "journal": "Cell. 2013;155(3):540-551.",
+      "url": "https://doi.org/10.1016/j.cell.2013.09.020",
+      "takeaway": "Intact HIV genomes that remained silent after stimulation suggested that standard assays could underestimate the replication-competent reservoir by as much as 60-fold.",
+      "pick": 8
+    },
+    {
+      "title": "Modified mRNA directs the fate of heart progenitor cells and induces vascular regeneration after myocardial infarction",
+      "authors": "Zangi L, Lui KO, von Gise A, et al.",
+      "journal": "Nat Biotechnol. 2013;31(10):898-907.",
+      "url": "https://doi.org/10.1038/nbt.2682",
+      "takeaway": "In mice with heart injury, transient expression of VEGF-A from modified mRNA changed cardiac progenitor cell fate and improved repair.",
+      "pick": 9
+    },
+    {
+      "title": "Smart-seq2 for sensitive full-length transcriptome profiling in single cells",
+      "authors": "Picelli S, Björklund ÅK, Faridani OR, et al.",
+      "journal": "Nat Methods. 2013;10(11):1096-1098.",
+      "url": "https://doi.org/10.1038/nmeth.2639",
+      "takeaway": "Smart-seq2 improved the sensitivity and coverage of full-length RNA sequencing from single cells.",
+      "pick": 10
+    }
+  ],
+  "2012": [
+    {
+      "title": "A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity",
+      "authors": "Jinek M, Chylinski K, Fonfara I, et al.",
+      "journal": "Science. 2012;337(6096):816-821.",
+      "url": "https://doi.org/10.1126/science.1225829",
+      "takeaway": "Researchers showed that changing a guide RNA could direct Cas9 to cut a chosen DNA sequence in vitro.",
+      "pick": 1
+    },
+    {
+      "title": "Topology of the human and mouse m6A RNA methylomes revealed by m6A-seq",
+      "authors": "Dominissini D, Moshitch-Moshkovitz S, Schwartz S, et al.",
+      "journal": "Nature. 2012;485(7397):201-206.",
+      "url": "https://doi.org/10.1038/nature11112",
+      "takeaway": "Transcriptome-wide mapping revealed thousands of m⁶A sites in human and mouse RNA, with enrichment near stop codons and in long internal exons.",
+      "pick": 2
+    },
+    {
+      "title": "Immune-correlates analysis of an HIV-1 vaccine efficacy trial",
+      "authors": "Haynes BF, Gilbert PB, McElrath MJ, et al.",
+      "journal": "N Engl J Med. 2012;366(14):1275-1286.",
+      "url": "https://doi.org/10.1056/nejmoa1113425",
+      "takeaway": "In the RV144 vaccine trial, stronger IgG binding to V1V2 correlated with lower HIV acquisition risk, whereas higher envelope-specific IgA correlated with higher risk.",
+      "pick": 3
+    },
+    {
+      "title": "Antiretroviral prophylaxis for HIV prevention in heterosexual men and women",
+      "authors": "Baeten JM, Donnell D, Ndase P, et al.",
+      "journal": "N Engl J Med. 2012;367(5):399-410.",
+      "url": "https://doi.org/10.1056/nejmoa1108524",
+      "takeaway": "Among heterosexual couples with different HIV status, daily tenofovir reduced HIV incidence by 67% and tenofovir plus emtricitabine by 75% versus placebo.",
+      "pick": 4
+    },
+    {
+      "title": "Increased erythropoiesis in mice injected with submicrogram quantities of pseudouridine-containing mRNA encoding erythropoietin",
+      "authors": "Karikó K, Muramatsu H, Keller JM, et al.",
+      "journal": "Mol Ther. 2012;20(5):948-953.",
+      "url": "https://doi.org/10.1038/mt.2012.7",
+      "takeaway": "Modified mRNA encoding erythropoietin stimulated red blood cell production in mice and increased circulating erythropoietin in macaques.",
+      "pick": 5
+    },
+    {
+      "title": "Nonviral delivery of self-amplifying RNA vaccines",
+      "authors": "Geall AJ, Verma A, Otten GR, et al.",
+      "journal": "Proc Natl Acad Sci U S A. 2012;109(36):14604-14609.",
+      "url": "https://doi.org/10.1073/pnas.1209367109",
+      "takeaway": "A nonviral formulation of self-amplifying RNA elicited protective immune responses in animal models, expanding the options for RNA vaccination.",
+      "pick": 6
+    },
+    {
+      "title": "Isolation of a novel coronavirus from a man with pneumonia in Saudi Arabia",
+      "authors": "Zaki AM, van Boheemen S, Bestebroer TM, et al.",
+      "journal": "N Engl J Med. 2012;367(19):1814-1820.",
+      "url": "https://doi.org/10.1056/nejmoa1211721",
+      "takeaway": "A previously unknown coronavirus isolated from a patient with severe pneumonia in Saudi Arabia revealed a new cause of human respiratory disease.",
+      "pick": 7
+    },
+    {
+      "title": "Broad and potent neutralization of HIV-1 by a gp41-specific human antibody",
+      "authors": "Huang J, Ofek G, Laub L, et al.",
+      "journal": "Nature. 2012;491(7424):406-412.",
+      "url": "https://doi.org/10.1038/nature11544",
+      "takeaway": "The antibody 10E8 recognized a conserved region of HIV gp41 and neutralized about 98% of the viruses tested.",
+      "pick": 8
+    },
+    {
+      "title": "Structure, function and diversity of the healthy human microbiome",
+      "authors": "Human Microbiome Project Consortium.",
+      "journal": "Nature. 2012;486(7402):207-214.",
+      "url": "https://doi.org/10.1038/nature11234",
+      "takeaway": "Healthy people carried very different microbial communities, yet many of the communities’ metabolic functions were remarkably consistent.",
+      "pick": 9
+    },
+    {
+      "title": "An integrated encyclopedia of DNA elements in the human genome",
+      "authors": "ENCODE Project Consortium.",
+      "journal": "Nature. 2012;489(7414):57-74.",
+      "url": "https://doi.org/10.1038/nature11247",
+      "takeaway": "ENCODE linked much of the human genome to measurable biochemical activity and mapped regulatory elements across many cell types.",
+      "pick": 10
+    }
+  ],
+  "2011": [
+    {
+      "title": "Prevention of HIV-1 infection with early antiretroviral therapy",
+      "authors": "Cohen MS, Chen YQ, McCauley M, et al.",
+      "journal": "N Engl J Med. 2011;365(6):493-505.",
+      "url": "https://doi.org/10.1056/nejmoa1105243",
+      "takeaway": "Early antiretroviral treatment reduced genetically linked HIV transmission to partners by 96% in the initial HPTN 052 analysis.",
+      "pick": 1
+    },
+    {
+      "title": "N6-methyladenosine in nuclear RNA is a major substrate of the obesity-associated FTO",
+      "authors": "Jia G, Fu Y, Zhao X, et al.",
+      "journal": "Nat Chem Biol. 2011;7(12):885-887.",
+      "url": "https://doi.org/10.1038/nchembio.687",
+      "takeaway": "FTO removed m⁶A from RNA, and changing FTO abundance in cells altered mRNA methylation, showing that the mark was reversible.",
+      "pick": 2
+    },
+    {
+      "title": "Generating the optimal mRNA for therapy: HPLC purification eliminates immune activation and improves translation of nucleoside-modified, protein-encoding mRNA",
+      "authors": "Karikó K, Muramatsu H, Ludwig J, et al.",
+      "journal": "Nucleic Acids Res. 2011;39(21):e142.",
+      "url": "https://doi.org/10.1093/nar/gkr695",
+      "takeaway": "Removing contaminants from modified mRNA sharply reduced inflammatory responses and increased protein production in primary cells.",
+      "pick": 3
+    },
+    {
+      "title": "CRISPR RNA maturation by trans-encoded small RNA and host factor RNase III",
+      "authors": "Deltcheva E, Chylinski K, Sharma CM, et al.",
+      "journal": "Nature. 2011;471(7340):602-607.",
+      "url": "https://doi.org/10.1038/nature09886",
+      "takeaway": "Researchers discovered that a second RNA called tracrRNA helps bacteria process CRISPR guide RNAs into their mature form.",
+      "pick": 4
+    },
+    {
+      "title": "Broad neutralization coverage of HIV by multiple highly potent antibodies",
+      "authors": "Walker LM, Huber M, Doores KJ, et al.",
+      "journal": "Nature. 2011;477(7365):466-470.",
+      "url": "https://doi.org/10.1038/nature10373",
+      "takeaway": "Several exceptionally potent antibodies from different donors together neutralized a broad range of HIV strains at low concentrations.",
+      "pick": 5
+    },
+    {
+      "title": "A neutralizing antibody selected from plasma cells that binds to group 1 and group 2 influenza A hemagglutinins",
+      "authors": "Corti D, Voss J, Gamblin SJ, et al.",
+      "journal": "Science. 2011;333(6044):850-856.",
+      "url": "https://doi.org/10.1126/science.1205669",
+      "takeaway": "A human antibody recognized a conserved influenza target shared across both major groups of influenza A viruses.",
+      "pick": 6
+    },
+    {
+      "title": "Successful establishment of Wolbachia in Aedes populations to suppress dengue transmission",
+      "authors": "Hoffmann AA, Montgomery BL, Popovici J, et al.",
+      "journal": "Nature. 2011;476(7361):454-457.",
+      "url": "https://doi.org/10.1038/nature10356",
+      "takeaway": "Wolbachia became established in wild mosquito populations in two Australian communities, showing that a proposed dengue control strategy could work in the field.",
+      "pick": 7
+    },
+    {
+      "title": "Full-length transcriptome assembly from RNA-Seq data without a reference genome",
+      "authors": "Grabherr MG, Haas BJ, Yassour M, et al.",
+      "journal": "Nat Biotechnol. 2011;29(7):644-652.",
+      "url": "https://doi.org/10.1038/nbt.1883",
+      "takeaway": "Trinity reconstructed full-length transcripts from short RNA sequencing reads even when no reference genome was available.",
+      "pick": 8
+    },
+    {
+      "title": "Tumour evolution inferred by single-cell sequencing",
+      "authors": "Navin N, Kendall J, Troge J, et al.",
+      "journal": "Nature. 2011;472(7341):90-94.",
+      "url": "https://doi.org/10.1038/nature09807",
+      "takeaway": "Sequencing individual breast cancer cells revealed distinct genetic lineages and helped reconstruct how tumors evolved.",
+      "pick": 9
+    },
+    {
+      "title": "Human papillomavirus and rising oropharyngeal cancer incidence in the United States",
+      "authors": "Chaturvedi AK, Engels EA, Pfeiffer RM, et al.",
+      "journal": "J Clin Oncol. 2011;29(32):4294-4301.",
+      "url": "https://doi.org/10.1200/jco.2011.36.4596",
+      "takeaway": "Tumor testing linked the rise in oropharyngeal cancer in the United States to a sharp increase in HPV-positive disease.",
+      "pick": 10
+    }
+  ],
+  "2010": [
+    {
+      "title": "Preexposure chemoprophylaxis for HIV prevention in men who have sex with men",
+      "authors": "Grant RM, Lama JR, Anderson PL, et al.",
+      "journal": "N Engl J Med. 2010;363(27):2587-2599.",
+      "url": "https://doi.org/10.1056/nejmoa1011205",
+      "takeaway": "Daily oral emtricitabine plus tenofovir reduced HIV incidence by 44% versus placebo in iPrEx, with drug detection strongly associated with protection.",
+      "pick": 1
+    },
+    {
+      "title": "Highly efficient reprogramming to pluripotency and directed differentiation of human cells with synthetic modified mRNA",
+      "authors": "Warren L, Manos PD, Ahfeldt T, et al.",
+      "journal": "Cell Stem Cell. 2010;7(5):618-630.",
+      "url": "https://doi.org/10.1016/j.stem.2010.08.012",
+      "takeaway": "Synthetic modified mRNA reprogrammed human cells to pluripotency and then directed them toward a muscle cell fate without integrating DNA.",
+      "pick": 2
+    },
+    {
+      "title": "Evidence of RNAi in humans from systemically administered siRNA via targeted nanoparticles",
+      "authors": "Davis ME, Zuckerman JE, Choi CH, et al.",
+      "journal": "Nature. 2010;464(7291):1067-1070.",
+      "url": "https://doi.org/10.1038/nature08956",
+      "takeaway": "Tumor biopsies provided direct evidence that systemically delivered siRNA could silence a target gene in people through RNA interference.",
+      "pick": 3
+    },
+    {
+      "title": "Rational design of envelope identifies broadly neutralizing human monoclonal antibodies to HIV-1",
+      "authors": "Wu X, Yang ZY, Li Y, et al.",
+      "journal": "Science. 2010;329(5993):856-861.",
+      "url": "https://doi.org/10.1126/science.1187659",
+      "takeaway": "Two related human antibodies directed at the HIV CD4-binding site neutralized more than 90% of the strains tested.",
+      "pick": 4
+    },
+    {
+      "title": "Rapid molecular detection of tuberculosis and rifampin resistance",
+      "authors": "Boehme CC, Nabeta P, Hillemann D, et al.",
+      "journal": "N Engl J Med. 2010;363(11):1005-1015.",
+      "url": "https://doi.org/10.1056/nejmoa0907847",
+      "takeaway": "A rapid molecular test detected tuberculosis and rifampin resistance directly from sputum in under two hours.",
+      "pick": 5
+    },
+    {
+      "title": "A human gut microbial gene catalogue established by metagenomic sequencing",
+      "authors": "Qin J, Li R, Raes J, et al.",
+      "journal": "Nature. 2010;464(7285):59-65.",
+      "url": "https://doi.org/10.1038/nature08821",
+      "takeaway": "Metagenomic sequencing of stool from 124 people produced a catalog of 3.3 million nonredundant gut microbial genes.",
+      "pick": 6
+    },
+    {
+      "title": "Differential expression analysis for sequence count data",
+      "authors": "Anders S, Huber W.",
+      "journal": "Genome Biol. 2010;11(10):R106.",
+      "url": "https://doi.org/10.1186/gb-2010-11-10-r106",
+      "takeaway": "DESeq modeled biological variability in sequencing counts to distinguish real expression changes from sampling noise.",
+      "pick": 7
+    },
+    {
+      "title": "Effectiveness and safety of tenofovir gel, an antiretroviral microbicide, for the prevention of HIV infection in women",
+      "authors": "Abdool Karim Q, Abdool Karim SS, Frohlich JA, et al.",
+      "journal": "Science. 2010;329(5996):1168-1174.",
+      "url": "https://doi.org/10.1126/science.1193748",
+      "takeaway": "In the CAPRISA 004 trial, tenofovir gel reduced HIV acquisition by an estimated 39% overall, with greater protection among highly adherent participants.",
+      "pick": 8
+    },
+    {
+      "title": "Mammalian microRNAs predominantly act to decrease target mRNA levels",
+      "authors": "Guo H, Ingolia NT, Weissman JS, et al.",
+      "journal": "Nature. 2010;466(7308):835-840.",
+      "url": "https://doi.org/10.1038/nature09267",
+      "takeaway": "Mammalian microRNAs reduced protein output predominantly by destabilizing target messenger RNAs.",
+      "pick": 9
+    },
+    {
+      "title": "A map of human genome variation from population-scale sequencing",
+      "authors": "1000 Genomes Project Consortium, Abecasis GR, Altshuler D, et al.",
+      "journal": "Nature. 2010;467(7319):1061-1073.",
+      "url": "https://doi.org/10.1038/nature09534",
+      "takeaway": "The pilot 1000 Genomes Project mapped roughly 15 million single-nucleotide variants and established a population-scale reference for human genetic variation.",
+      "pick": 10
+    }
+  ]
+}

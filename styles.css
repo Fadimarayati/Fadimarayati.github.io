@@ -18,7 +18,7 @@ body {
   line-height: 1.55;
 }
 
-h1, h4 {
+h1, h2, h4 {
   font-family: inherit;
   font-weight: 400;
 }
@@ -29,7 +29,7 @@ a {
 
 /* Home page */
 .home-container {
-  max-width: 440px;
+  max-width: 680px;
   margin: 0 auto;
   padding: 64px 24px 80px;
   text-align: center;
@@ -55,7 +55,8 @@ a {
   flex-wrap: wrap;
   justify-content: center;
   gap: 6px 16px;
-  margin: 0 0 40px;
+  max-width: 480px;
+  margin: 0 auto 44px;
 }
 
 .social-links a {
@@ -67,6 +68,31 @@ a {
   text-decoration: underline;
 }
 
+.featured-nav {
+  margin: 0 0 36px;
+}
+
+.featured-nav a {
+  text-decoration: none;
+}
+
+.featured-nav a:hover {
+  background-color: #ffff00;
+}
+
+.home-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 48px;
+  align-items: start;
+}
+
+.home-section h2 {
+  font-size: 1rem;
+  margin: 0 0 18px;
+  color: #555555;
+}
+
 .nav-links {
   list-style: none;
   padding: 0;
@@ -74,11 +100,7 @@ a {
 }
 
 .nav-links li {
-  margin: 0 0 14px;
-}
-
-.nav-links li.section-gap {
-  margin-bottom: 32px;
+  margin: 0 0 12px;
 }
 
 .nav-links a {
@@ -89,7 +111,7 @@ a {
   background-color: #ffff00;
 }
 
-/* Yearly reading list pages */
+/* Yearly reading list pages (Books & Research Papers) */
 .year-page {
   padding: 48px 32px 80px;
 }
@@ -157,8 +179,21 @@ a {
   background-color: #ffff00;
 }
 
+.paper-own {
+  margin-left: 6px;
+  font-size: 0.85em;
+  color: #555555;
+  white-space: nowrap;
+}
+
+.paper-meta {
+  margin: 6px 0 0;
+  font-size: 0.88em;
+  color: #444444;
+}
+
 .book-quote {
-  margin: 12px 0 0;
+  margin: 10px 0 0;
   text-indent: 40px;
 }
 
@@ -170,5 +205,12 @@ a {
 
   .year-page {
     padding: 32px 20px 64px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-sections {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 }

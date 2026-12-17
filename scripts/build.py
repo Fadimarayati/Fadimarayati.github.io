@@ -71,18 +71,52 @@ def render_book_item(book: dict) -> str:
     return "\n".join(lines)
 
 
-def render_index(profile: dict, years: list[str]) -> str:
+def render_paper_item(paper: dict) -> str:
+    title = paper.get("title", "").strip()
+    authors = paper.get("authors", "").strip()
+    journal = paper.get("journal", "").strip()
+    url = (paper.get("url") or "").strip()
+    takeaway = (paper.get("takeaway") or "").strip()
+    contribution = (paper.get("contribution") or "").strip()
+
+    if url:
+        inner = f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)}</a>'
+    else:
+        inner = esc(title)
+
+    own_tag = f' <span class="paper-own">[{esc(contribution)}]</span>' if contribution else ""
+    meta = " — ".join(part for part in (authors, journal) if part)
+
+    lines = [
+        "          <li>",
+        f'            <span class="book-title">{inner}</span>{own_tag}',
+    ]
+    if meta:
+        lines.append(f'            <p class="paper-meta">{esc(meta)}</p>')
+    if takeaway:
+        lines.append(f'            <p class="book-quote">{esc(takeaway)}</p>')
+    lines.append("          </li>")
+    return "\n".join(lines)
+
+
+def render_index(profile: dict, book_years: list[str], paper_years: list[str]) -> str:
     name = profile["name"]
     headshot = profile["headshot"]
     favicon = profile["favicon"]
     socials_html = render_socials(profile.get("socials", []))
 
-    nav_items = []
+    photo_block = ""
     if profile.get("show_photography"):
-        nav_items.append('      <li class="section-gap"><a href="photography.html">Photography</a></li>')
-    for year in years:
-        nav_items.append(f'      <li><a href="books{esc(year)}.html">Books I Read In {esc(year)}</a></li>')
-    nav_html = "\n".join(nav_items)
+        photo_block = '    <p class="featured-nav"><a href="photography.html">Photography</a></p>\n'
+
+    book_nav = "\n".join(
+        f'          <li><a href="books{esc(y)}.html">Books I Read In {esc(y)}</a></li>'
+        for y in book_years
+    )
+    paper_nav = "\n".join(
+        f'          <li><a href="papers{esc(y)}.html">Papers I Read In {esc(y)}</a></li>'
+        for y in paper_years
+    )
 
     return f"""{head_html(name, favicon)}
 <body>
@@ -92,20 +126,45 @@ def render_index(profile: dict, years: list[str]) -> str:
     <nav class="social-links" aria-label="Social links">
       {socials_html}
     </nav>
-    <ul class="nav-links" aria-label="Reading lists by year">
-{nav_html}
-    </ul>
+{photo_block}    <div class="home-sections">
+      <section class="home-section" aria-label="Books by year">
+        <h2>Books</h2>
+        <ul class="nav-links">
+{book_nav}
+        </ul>
+      </section>
+      <section class="home-section" aria-label="Research papers by year">
+        <h2>Research Papers</h2>
+        <ul class="nav-links">
+{paper_nav}
+        </ul>
+      </section>
+    </div>
   </main>
 </body>
 </html>
 """
 
 
-def render_year_page(profile: dict, year: str, books: list[dict], years: list[str]) -> str:
+def render_year_page(
+    profile: dict,
+    year: str,
+    items: list[dict],
+    years: list[str],
+    *,
+    kind: str,
+) -> str:
     name = profile["name"]
     headshot = profile["headshot"]
     favicon = profile["favicon"]
     socials_html = render_socials(profile.get("socials", []))
+
+    is_papers = kind == "papers"
+    prefix = "papers" if is_papers else "books"
+    page_title = f"{year} Research Papers" if is_papers else f"{year} Reading List"
+    heading = f"A Year In Papers ({year})" if is_papers else f"A Year In Books ({year})"
+    aria_label = f"Research papers from {year}" if is_papers else f"Books read in {year}"
+    item_renderer = render_paper_item if is_papers else render_book_item
 
     idx = years.index(year)
     older_year = years[idx + 1] if idx + 1 < len(years) else None
@@ -113,15 +172,15 @@ def render_year_page(profile: dict, year: str, books: list[dict], years: list[st
 
     subnav_parts = []
     if older_year:
-        subnav_parts.append(f'You can read last year\'s <a href="books{esc(older_year)}.html">here</a>.')
+        subnav_parts.append(f'You can read last year\'s <a href="{prefix}{esc(older_year)}.html">here</a>.')
     elif newer_year:
-        subnav_parts.append(f'You can read next year\'s <a href="books{esc(newer_year)}.html">here</a>.')
+        subnav_parts.append(f'You can read next year\'s <a href="{prefix}{esc(newer_year)}.html">here</a>.')
     subnav_html = f'      <p class="year-subnav">{" ".join(subnav_parts)}</p>' if subnav_parts else ""
 
-    columns = split_into_columns(books, num_cols=3)
+    columns = split_into_columns(items, num_cols=3)
     col_blocks = []
-    for start_num, col_books in columns:
-        items_html = "\n".join(render_book_item(book) for book in col_books)
+    for start_num, col_items in columns:
+        items_html = "\n".join(item_renderer(item) for item in col_items)
         col_blocks.append(
             f"""      <div class="books-col">
         <ol start="{start_num}">
@@ -130,7 +189,7 @@ def render_year_page(profile: dict, year: str, books: list[dict], years: list[st
       </div>"""
         )
 
-    return f"""{head_html(f"{year} Reading List", favicon)}
+    return f"""{head_html(page_title, favicon)}
 <body>
   <main class="year-page">
     <header class="year-header">
@@ -139,11 +198,11 @@ def render_year_page(profile: dict, year: str, books: list[dict], years: list[st
         <a class="home-link" href="index.html">Home</a>
         {socials_html}
       </nav>
-      <h1>A Year In Books ({esc(year)})</h1>
+      <h1>{esc(heading)}</h1>
 {subnav_html}
     </header>
 
-    <section class="books-grid" aria-label="Books read in {esc(year)}">
+    <section class="books-grid" aria-label="{esc(aria_label)}">
 {chr(10).join(col_blocks)}
     </section>
   </main>
@@ -155,24 +214,44 @@ def render_year_page(profile: dict, year: str, books: list[dict], years: list[st
 def main() -> None:
     profile = json.loads((DATA_DIR / "profile.json").read_text(encoding="utf-8"))
     books_by_year = json.loads((DATA_DIR / "books.json").read_text(encoding="utf-8"))
-    years = sorted(books_by_year.keys(), key=int, reverse=True)
+    papers_path = DATA_DIR / "papers.json"
+    papers_by_year = json.loads(papers_path.read_text(encoding="utf-8")) if papers_path.exists() else {}
 
-    # Remove any stale books*.html pages not in current years
-    valid_pages = {f"books{y}.html" for y in years}
+    book_years = sorted(books_by_year.keys(), key=int, reverse=True)
+    paper_years = sorted(papers_by_year.keys(), key=int, reverse=True)
+
+    # Remove stale generated year pages
+    valid_book_pages = {f"books{y}.html" for y in book_years}
     for old_page in ROOT.glob("books*.html"):
-        if old_page.name not in valid_pages:
+        if old_page.name not in valid_book_pages:
             old_page.unlink()
 
-    (ROOT / "index.html").write_text(render_index(profile, years), encoding="utf-8")
-    for year in years:
+    valid_paper_pages = {f"papers{y}.html" for y in paper_years}
+    for old_page in ROOT.glob("papers*.html"):
+        if old_page.name not in valid_paper_pages:
+            old_page.unlink()
+
+    (ROOT / "index.html").write_text(render_index(profile, book_years, paper_years), encoding="utf-8")
+
+    for year in book_years:
         (ROOT / f"books{year}.html").write_text(
-            render_year_page(profile, year, books_by_year[year], years),
+            render_year_page(profile, year, books_by_year[year], book_years, kind="books"),
+            encoding="utf-8",
+        )
+
+    for year in paper_years:
+        (ROOT / f"papers{year}.html").write_text(
+            render_year_page(profile, year, papers_by_year[year], paper_years, kind="papers"),
             encoding="utf-8",
         )
 
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
-    total = sum(len(books_by_year[y]) for y in years)
-    print(f"Built index.html and {len(years)} year pages ({years[-1]}–{years[0]}, {total} books total).")
+    total_books = sum(len(books_by_year[y]) for y in book_years)
+    total_papers = sum(len(papers_by_year[y]) for y in paper_years)
+    print(
+        f"Built index.html, {len(book_years)} book pages ({total_books} books), "
+        f"and {len(paper_years)} paper pages ({total_papers} papers)."
+    )
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Fadimarayati.github.io
 
-Personal reading list archive hosted on GitHub Pages at [https://fadimarayati.github.io/](https://fadimarayati.github.io/).
+Personal reading list & scientific research library hosted on GitHub Pages at [https://fadimarayati.github.io/](https://fadimarayati.github.io/).
 
 - **GitHub:** https://github.com/Fadimarayati
 - **Hugging Face:** https://huggingface.co/fadimarayati
@@ -12,7 +12,7 @@ Personal reading list archive hosted on GitHub Pages at [https://fadimarayati.gi
 
 ## Updating the site
 
-1. Edit `data/books.json` (or `data/profile.json`).
+1. Edit `data/books.json`, `data/papers.json`, or `data/profile.json`.
 2. Regenerate the static HTML pages:
 
 ```bash
