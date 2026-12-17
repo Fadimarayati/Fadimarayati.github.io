@@ -51,12 +51,15 @@ a {
 }
 
 .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
   margin: 0 0 40px;
 }
 
 .social-links a {
   text-decoration: none;
-  margin: 0 8px;
   white-space: nowrap;
 }
 
