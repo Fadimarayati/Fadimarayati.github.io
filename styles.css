@@ -1,0 +1,171 @@
+/* Ultra-minimal coding-style layout modeled on ninkle.github.io */
+
+:root {
+  --font-mono: 'Cutive Mono', ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 1300px;
+  background: #ffffff;
+  color: #000000;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+h1, h4 {
+  font-family: inherit;
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+}
+
+/* Home page */
+.home-container {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 2rem;
+  margin: 0 0 24px;
+}
+
+.headshot {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  margin: 0 auto 24px;
+}
+
+.social-links {
+  margin: 0 0 40px;
+}
+
+.social-links a {
+  text-decoration: none;
+  margin: 0 8px;
+  white-space: nowrap;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  margin: 0 0 14px;
+}
+
+.nav-links li.section-gap {
+  margin-bottom: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  background-color: #ffff00;
+}
+
+/* Yearly reading list pages */
+.year-page {
+  padding: 48px 32px 80px;
+}
+
+.year-header {
+  margin-bottom: 48px;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 24px;
+}
+
+.headshot-sm {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.top-nav a {
+  text-decoration: none;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+.top-nav .home-link {
+  font-size: 1.05rem;
+  margin-right: 12px;
+}
+
+.year-header h1 {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.year-subnav {
+  margin: 0;
+  font-style: italic;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 40px;
+  align-items: start;
+}
+
+.books-col ol {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.books-col li {
+  margin-bottom: 28px;
+}
+
+.book-title {
+  background-color: #ffff00;
+}
+
+.book-quote {
+  margin: 12px 0 0;
+  text-indent: 40px;
+}
+
+@media (max-width: 900px) {
+  .books-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .year-page {
+    padding: 32px 20px 64px;
+  }
+}

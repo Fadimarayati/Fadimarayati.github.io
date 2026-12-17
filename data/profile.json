@@ -1,0 +1,26 @@
+{
+  "name": "Bahjat Fadi Marayati",
+  "username": "Fadimarayati",
+  "headshot": "assets/headshot.jpg",
+  "favicon": "assets/favicon.svg",
+  "intro": "A running log of books I have read over the past ten years.",
+  "show_photography": false,
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Fadimarayati"
+    },
+    {
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/fadimarayati"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/b-fadi-marayati-b54663256/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/RNAloops"
+    }
+  ]
+}

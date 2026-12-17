@@ -1,0 +1,806 @@
+{
+  "2026": [
+    {
+      "title": "Machineries of Similarity and Difference",
+      "author": "David Ribes",
+      "url": "https://mitpress.mit.edu/9780262553599/machineries-of-similarity-and-difference/",
+      "quote": "The world is One just so far as its parts hang together by any definite connexion. It is many just so far as any definite connexion fails to obtain."
+    },
+    {
+      "title": "A Pox on Fools",
+      "author": "Thomas Levenson",
+      "url": "https://www.penguinrandomhouse.com/books/808113/a-pox-on-fools-by-thomas-levenson/9798217155026/",
+      "quote": "We don’t know their names. We almost certainly never will."
+    },
+    {
+      "title": "Inside the LLM",
+      "author": "Edward Raff et al.",
+      "url": "https://www.manning.com/books/inside-the-llm",
+      "quote": "The technology in this space is evolving at a maddening pace."
+    },
+    {
+      "title": "The Fight of Our Lives: AIDS in America",
+      "author": "David Levithan & Gabriel Duckels",
+      "url": "https://www.penguinrandomhouse.com/books/737430/the-fight-of-our-lives-aids-in-america-by-david-levithan-and-gabriel-duckels/",
+      "quote": "The first reports of a ‘gay pneumonia’ or ‘gay cancer’ appear in medical journals"
+    },
+    {
+      "title": "Sneeze",
+      "author": "David Miles",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9798217253661",
+      "quote": "I needed a procedure called a haematopoietic stem cell transplant."
+    },
+    {
+      "title": "Beyond Inheritance",
+      "author": "Roxanne Khamsi",
+      "url": "https://www.penguinrandomhouse.com/books/711682/beyond-inheritance-by-roxanne-khamsi/",
+      "quote": "You are a slightly different genetic version of yourself today from yesterday"
+    },
+    {
+      "title": "The Cure for Everything",
+      "author": "Michelle A. Williams with Linda Marsa",
+      "url": "https://www.penguinrandomhouse.com/books/718881/the-cure-for-everything-by-michelle-a-williams-with-linda-marsa/9780593595541/",
+      "quote": "Public health was the driving force behind the formation of our clean, modern cities."
+    },
+    {
+      "title": "Co-Existence",
+      "author": "Ethan Mollick",
+      "url": "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/",
+      "quote": "Things are very weird. They may get weirder."
+    },
+    {
+      "title": "Life’s Chemical Secret",
+      "author": "Addy Pross",
+      "url": "https://mitpress.mit.edu/9780262054836/lifes-chemical-secret/",
+      "quote": "Nature, the Ultimate Technologist"
+    },
+    {
+      "title": "God AI",
+      "author": "Toby Walsh",
+      "url": "https://www.penguinrandomhouse.com/books/840468/god-ai-by-toby-walsh/9781685893019/",
+      "quote": "It was a simple dream: I wanted to build artificial intelligence."
+    },
+    {
+      "title": "The Epi Logs",
+      "author": "Anne Schuchat",
+      "url": "https://press.jhu.edu/books/title/54227/epi-logs",
+      "quote": "Building the plane while flying it through a storm"
+    },
+    {
+      "title": "Our Biological Future",
+      "author": "Gigi Kwik Gronvall",
+      "url": "https://www.press.jhu.edu/books/title/54178/our-biological-future",
+      "quote": "Public benefits are not guaranteed"
+    },
+    {
+      "title": "Smarter Than Us",
+      "author": "Geoffrey Hinton with Patchen Barss",
+      "url": "https://www.penguinrandomhouse.com/books/835891/smarter-than-us-by-geoffrey-hinton-with-patchen-barss/9798217379699/",
+      "quote": "Of course we’re amazing. To us."
+    },
+    {
+      "title": "When Machines Act",
+      "author": "Jeffrey Sonnenfeld, David Siegel & Stephen Henriques",
+      "url": "https://mitpress.mit.edu/9780262065184/when-machines-act/",
+      "quote": "An agentic system is a different kind of tool from the chatbot that drafts an email"
+    },
+    {
+      "title": "Deep Unlearning",
+      "author": "Timnit Gebru",
+      "url": "https://www.kirkusreviews.com/book-reviews/timnit-gebru/deep-unlearning/",
+      "quote": "science and tech are not only political"
+    },
+    {
+      "title": "How to Talk to AI",
+      "author": "Jamie Bartlett",
+      "url": "https://www.kirkusreviews.com/book-reviews/jamie-bartlett/how-to-talk-to-ai/",
+      "quote": "be as specific, precise, and comprehensive as possible"
+    },
+    {
+      "title": "Life Beyond Measure",
+      "author": "Ed Yong",
+      "url": "https://www.kirkusreviews.com/book-reviews/ed-yong/life-beyond-measure/",
+      "quote": "almost all life is microscopic and most of it is unknown."
+    },
+    {
+      "title": "Devil on the Run",
+      "author": "David Quammen",
+      "url": "https://www.kirkusreviews.com/book-reviews/david-quammen/devil-on-the-run/",
+      "quote": "a rogue cell line"
+    },
+    {
+      "title": "Netherworld",
+      "author": "Chelsea Wood",
+      "url": "https://www.kirkusreviews.com/book-reviews/chelsea-wood/netherworld/",
+      "quote": "little-noticed, largely undocumented mass extinction event for parasite species."
+    },
+    {
+      "title": "Shadow Zone",
+      "author": "Daniel Suarez",
+      "url": "https://www.penguinrandomhouse.com/books/787582/shadow-zone-by-daniel-suarez/",
+      "quote": ""
+    }
+  ],
+  "2025": [
+    {
+      "title": "AI Engineering",
+      "author": "Chip Huyen",
+      "url": "https://ingramacademic.com/products/ai-engineering-9781098166304",
+      "quote": "I call this approach evaluation-driven development."
+    },
+    {
+      "title": "RNA Therapeutics",
+      "author": "Mouldy Sioud (ed.)",
+      "url": "https://link.springer.com/book/10.1007/978-1-0716-4742-4",
+      "quote": "their ability to target virtually any genetic component within the cell"
+    },
+    {
+      "title": "Everything Is Tuberculosis",
+      "author": "John Green",
+      "url": "https://www.penguinrandomhouse.com/books/312472/everything-is-tuberculosis-by-john-green/",
+      "quote": "We must also address the root cause of tuberculosis, which is injustice."
+    },
+    {
+      "title": "Empire of AI",
+      "author": "Karen Hao",
+      "url": "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/9780593657508/",
+      "quote": "Artificial intelligence doesn’t have to be what it is today."
+    },
+    {
+      "title": "The AI Con",
+      "author": "Emily M. Bender & Alex Hanna",
+      "url": "https://www.penguin.co.uk/books/468070/the-ai-con-by-hanna-emily-m-bender-and-alex/9781847928610",
+      "quote": "First off, how do they define human values?"
+    },
+    {
+      "title": "The Age of Diagnosis",
+      "author": "Suzanne O’Sullivan",
+      "url": "https://www.penguinrandomhouse.com/books/767687/the-age-of-diagnosis-by-dr-suzanne-osullivan/",
+      "quote": "Finding genetic diseases is considerably easier than treating them."
+    },
+    {
+      "title": "The Thinking Machine",
+      "author": "Stephen Witt",
+      "url": "https://www.penguinrandomhouse.com/books/757558/the-thinking-machine-by-stephen-witt/",
+      "quote": "As a result, his level of forgiveness for even the largest screw-ups is extremely high."
+    },
+    {
+      "title": "The Great Nerve",
+      "author": "Kevin Tracey",
+      "url": "https://www.penguinrandomhouse.com/books/746339/the-great-nerve-by-kevin-j-tracey-md/9780593716991/",
+      "quote": "Deep breathing is one way you can voluntarily stimulate your own vagus nerve."
+    },
+    {
+      "title": "The Scaling Era",
+      "author": "Dwarkesh Patel",
+      "url": "https://books.google.com/books/about/The_Scaling_Era.html?id=F9vk0AEACAAJ",
+      "quote": "It depends on how you want to define reasoning."
+    },
+    {
+      "title": "The Dream Hotel",
+      "author": "Laila Lalami",
+      "url": "https://www.penguinrandomhouse.com/books/717465/the-dream-hotel-by-laila-lalami/9780593317600/",
+      "quote": "Under the right circumstances, anything can be made into something sinister."
+    }
+  ],
+  "2024": [
+    {
+      "title": "The Catalyst",
+      "author": "Thomas R. Cech",
+      "url": "https://wwnorton.co.uk/books/9781324050681-the-catalyst",
+      "quote": "research that was driven by scientific curiosity alone."
+    },
+    {
+      "title": "Trends in mRNA Vaccine Research",
+      "author": "Gabor Tamas Szabo & Norbert Pardi (eds.)",
+      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9783527838394",
+      "quote": "the cumulative knowledge and advancements across multiple scientific fields."
+    },
+    {
+      "title": "Build a Large Language Model (From Scratch)",
+      "author": "Sebastian Raschka",
+      "url": "https://www.manning.com/books/build-a-large-language-model-from-scratch/",
+      "quote": "they can process and generate text in ways that appear coherent and contextually relevant"
+    },
+    {
+      "title": "AI Snake Oil",
+      "author": "Arvind Narayanan & Sayash Kapoor",
+      "url": "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil",
+      "quote": "They generate text by repeatedly producing one word at a time."
+    },
+    {
+      "title": "On Call",
+      "author": "Anthony Fauci",
+      "url": "https://books.google.com/books/about/On_Call.html?id=L2_8EAAAQBAJ",
+      "quote": "As new information evolves, the process of science allows for self-correction."
+    },
+    {
+      "title": "The Living Medicine",
+      "author": "Lina Zeldovich",
+      "url": "https://academic.macmillan.com/academictrade/9781250283382/thelivingmedicine/",
+      "quote": "It may have been the slightly dirty glass you drank from at the picnic."
+    },
+    {
+      "title": "The Immune Mind",
+      "author": "Monty Lyman",
+      "url": "https://www.penguin.co.uk/books/446384/the-immune-mind-by-lyman-dr-monty/9781473598126",
+      "quote": "The disease was hiding in plain sight."
+    },
+    {
+      "title": "The Genetic Book of the Dead",
+      "author": "Richard Dawkins",
+      "url": "https://www.bloomsbury.com/uk/genetic-book-of-the-dead-9781035907762/",
+      "quote": "Most mutations pass unnoticed by natural selection."
+    },
+    {
+      "title": "The Nvidia Way",
+      "author": "Tae Kim",
+      "url": "https://wwnorton.co.uk/books/9781324086710-the-nvidia-way",
+      "quote": "Greatness is not intelligence."
+    },
+    {
+      "title": "The Ministry of Time",
+      "author": "Kaliane Bradley",
+      "url": "https://www.hachette.co.uk/titles/kaliane-bradley/the-ministry-of-time/9781399743600/",
+      "quote": "Forgiveness and hope are miracles."
+    }
+  ],
+  "2023": [
+    {
+      "title": "Breaking Through",
+      "author": "Katalin Karikó",
+      "url": "https://www.penguinrandomhouse.com/books/706251/breaking-through-by-katalin-kariko/9780593443187/",
+      "quote": "What I lacked in natural ability, I could make up for in effort."
+    },
+    {
+      "title": "mRNA Vaccines",
+      "author": "Dong Yu & Benjamin Petsch (eds.)",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-18070-5",
+      "quote": "enables a fast adaptation to new emerging pathogens."
+    },
+    {
+      "title": "The Worlds I See",
+      "author": "Fei-Fei Li",
+      "url": "https://academic.macmillan.com/academictrade/9781250897930/theworldsisee/",
+      "quote": "Time lost its meaning in the lab, and I lost myself in the work."
+    },
+    {
+      "title": "The Good Virus",
+      "author": "Tom Ireland",
+      "url": "https://wwnorton.co.uk/books/9781324050834-the-good-virus",
+      "quote": "How can such complex and labor-intensive medicine ever be available to millions of people?"
+    },
+    {
+      "title": "The Coming Wave",
+      "author": "Mustafa Suleyman & Michael Bhaskar",
+      "url": "https://www.penguin.co.uk/books/454199/the-coming-wave-by-bhaskar-mustafa-suleyman-and-michael/9781529901412",
+      "quote": "New technologies evolve by colliding and combining with other technologies."
+    },
+    {
+      "title": "Pathogenesis",
+      "author": "Jonathan Kennedy",
+      "url": "https://www.penguinrandomhouse.com/books/688097/pathogenesis-by-jonathan-kennedy/",
+      "quote": "There is one universally incorrect choice: do nothing."
+    },
+    {
+      "title": "The Exceptions",
+      "author": "Kate Zernike",
+      "url": "https://www.simonandschuster.com/books/The-Exceptions/Kate-Zernike/9781982131852",
+      "quote": "It did not look like what we thought discrimination looked like."
+    },
+    {
+      "title": "The Big Fail",
+      "author": "Joe Nocera & Bethany McLean",
+      "url": "https://www.penguinrandomhouse.com/books/670529/the-big-fail-by-joe-nocera-and-bethany-mclean/",
+      "quote": "it was just, we need to do something."
+    },
+    {
+      "title": "The Heat Will Kill You First",
+      "author": "Jeff Goodell",
+      "url": "https://books.google.com/books/about/The_Heat_Will_Kill_You_First.html?hl=en&id=JEuEzwEACAAJ&output=html_text",
+      "quote": "Heat moves less like a river through a canyon and more like laughter through a crowd"
+    },
+    {
+      "title": "The Maniac",
+      "author": "Benjamín Labatut",
+      "url": "https://www.penguinrandomhouse.com/books/725022/the-maniac-by-benjamin-labatut/9780593654484/",
+      "quote": "This is the maturing crisis of technology."
+    }
+  ],
+  "2022": [
+    {
+      "title": "Breathless",
+      "author": "David Quammen",
+      "url": "https://www.simonandschuster.com/books/Breathless/David-Quammen/9781982164362",
+      "quote": "Then came the pangolins."
+    },
+    {
+      "title": "Designing Machine Learning Systems",
+      "author": "Chip Huyen",
+      "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/copyright-page01.html",
+      "quote": "most businesses don’t care about ML metrics unless they can move business metrics"
+    },
+    {
+      "title": "The Viral Underclass",
+      "author": "Steven Thrasher",
+      "url": "https://academic.macmillan.com/academictrade/9781250796639/theviralunderclass/",
+      "quote": "When we follow the virus—any virus, really—we follow the fault lines of our culture."
+    },
+    {
+      "title": "The Song of the Cell",
+      "author": "Siddhartha Mukherjee",
+      "url": "https://www.simonandschuster.net/books/The-Song-of-the-Cell/Siddhartha-Mukherjee/9781982117351",
+      "quote": "Because cell biology sits at the center of the medical mysteries."
+    },
+    {
+      "title": "An Immense World",
+      "author": "Ed Yong",
+      "url": "https://www.penguinrandomhouse.com/books/616914/an-immense-world-by-ed-yong/9780593133231/",
+      "quote": "And sometimes what we miss is breathtaking."
+    },
+    {
+      "title": "Chip War",
+      "author": "Chris Miller",
+      "url": "https://www.simonandschuster.com/books/Chip-War/Chris-Miller/9781982172008",
+      "quote": "No product is more central to international trade than semiconductors."
+    },
+    {
+      "title": "The Mountain in the Sea",
+      "author": "Ray Nayler",
+      "url": "https://books.google.com/books/about/The_Mountain_in_the_Sea.html?id=uf_yzgEACAAJ",
+      "quote": "How we see the world matters—but knowing how the world sees us also matters."
+    },
+    {
+      "title": "The Chaos Machine",
+      "author": "Max Fisher",
+      "url": "https://www.hachette.co.uk/titles/peter-ganim/the-chaos-machine/9781529416398/",
+      "quote": "But human instincts to conform run deep."
+    },
+    {
+      "title": "The Facemaker",
+      "author": "Lindsey Fitzharris",
+      "url": "https://us.macmillan.com/books/9780374719661/thefacemaker/",
+      "quote": "The war and all its horrors were as yet unimaginable"
+    },
+    {
+      "title": "Upgrade",
+      "author": "Blake Crouch",
+      "url": "https://www.penguinrandomhouse.com/books/622610/upgrade-by-blake-crouch/9780593157534/",
+      "quote": "We don’t have an intelligence problem. We have a compassion problem."
+    }
+  ],
+  "2021": [
+    {
+      "title": "A Shot to Save the World",
+      "author": "Gregory Zuckerman",
+      "url": "https://www.penguinrandomhouse.com/books/678673/a-shot-to-save-the-world-by-gregory-zuckerman/",
+      "quote": "Mice lie, monkeys mislead, and ferrets are weasels."
+    },
+    {
+      "title": "The Vaccine",
+      "author": "Joe Miller with Özlem Türeci & Uğur Şahin",
+      "url": "https://books.google.com/books/about/The_Vaccine.html?hl=en&id=jwlHEAAAQBAJ&output=html_text",
+      "quote": "What follows is, so to speak, just the first draft of history."
+    },
+    {
+      "title": "Let the Record Show",
+      "author": "Sarah Schulman",
+      "url": "https://books.google.com/books/about/Let_the_Record_Show.html?id=FFX2DwAAQBAJ",
+      "quote": "People who are desperate are much more effective than people who have time to waste."
+    },
+    {
+      "title": "The Code Breaker",
+      "author": "Walter Isaacson",
+      "url": "https://books.google.com/books/about/The_Code_Breaker.html?id=eCIFEAAAQBAJ",
+      "quote": "Children who study digital coding will be joined by those who study genetic code."
+    },
+    {
+      "title": "The Premonition",
+      "author": "Michael Lewis",
+      "url": "https://wwnorton.co.uk/books/9780393881554-the-premonition",
+      "quote": "You can keep mistakes from happening if you can identify the almost mistakes."
+    },
+    {
+      "title": "The First Shots",
+      "author": "Brendan Borrell",
+      "url": "https://books.google.com/books?id=iyAgEAAAQBAJ",
+      "quote": "he learned something that made his hair stand on end"
+    },
+    {
+      "title": "The Plague Year",
+      "author": "Lawrence Wright",
+      "url": "https://www.kirkusreviews.com/book-reviews/lawrence-wright/the-plague-year/",
+      "quote": "For Fauci, science was a self-correcting compass, always pointed at the truth."
+    },
+    {
+      "title": "Atlas of AI",
+      "author": "Kate Crawford",
+      "url": "https://books.google.com/books/about/Atlas_of_AI.html?id=XvEdEAAAQBAJ",
+      "quote": "Datasets are also proxies—stand-ins for what they claim to measure."
+    },
+    {
+      "title": "Immune",
+      "author": "Philipp Dettmer",
+      "url": "https://www.penguinrandomhouse.com/books/669586/immune-by-philipp-dettmer/",
+      "quote": "An antigen is a piece of an enemy that your immune system can recognize."
+    },
+    {
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "url": "https://global.penguinrandomhouse.com/announcements/new-andy-weir-novel-project-hail-mary-to-be-published-in-may-2021/",
+      "quote": "But it was a scientific poke with a very scientific stick."
+    }
+  ],
+  "2020": [
+    {
+      "title": "The Rules of Contagion",
+      "author": "Adam Kucharski",
+      "url": "https://www.hachettebookgroup.com/titles/adam-kucharski/the-rules-of-contagion/9781541674332/",
+      "quote": "The epidemic was still going, but these delays made it look like it was almost over."
+    },
+    {
+      "title": "The Alignment Problem",
+      "author": "Brian Christian",
+      "url": "https://books.google.com/books/about/The_Alignment_Problem.html?id=FyKpzQEACAAJ",
+      "quote": "Given the observed behaviour, what reward signal, if any, is being optimized?"
+    },
+    {
+      "title": "The Knowledge Machine",
+      "author": "Michael Strevens",
+      "url": "https://www.penguin.co.uk/books/284923/the-knowledge-machine-by-strevens-michael/9780241205792",
+      "quote": "It is a rule for doing rather than thinking"
+    },
+    {
+      "title": "Calling Bullshit",
+      "author": "Carl Bergstrom & Jevin West",
+      "url": "https://www.penguinrandomhouse.com/books/563882/calling-bullshit-by-carl-t-bergstrom-and-jevin-d-west/9780525509196/",
+      "quote": "Being able to spot bullshit based on data is a critical skill."
+    },
+    {
+      "title": "To Make the Wounded Whole",
+      "author": "Dan Royles",
+      "url": "https://uncpress.org/9781469659503/to-make-the-wounded-whole/",
+      "quote": "AIDS has devastated Black America and continues to do so"
+    },
+    {
+      "title": "The Great Secret",
+      "author": "Jennet Conant",
+      "url": "https://wwnorton.co.uk/books/9781324002505-the-great-secret",
+      "quote": "a disease characterized by abnormal, unrestrained cell growth."
+    },
+    {
+      "title": "Apollo’s Arrow",
+      "author": "Nicholas Christakis",
+      "url": "https://www.hachette.co.uk/titles/nicholas-a-christakis/apollos-arrow/9780316628211/",
+      "quote": "And, like plagues, hope is an enduring part of the human condition."
+    },
+    {
+      "title": "The End of October",
+      "author": "Lawrence Wright",
+      "url": "https://books.google.com/books?id=-3OHzQEACAAJ",
+      "quote": "It evolves, it changes, and it never becomes complacent."
+    },
+    {
+      "title": "A World Without Work",
+      "author": "Daniel Susskind",
+      "url": "https://academic.macmillan.com/academictrade/9781250808257/aworldwithoutwork/",
+      "quote": "The problem is not simply how to live, but how to live well"
+    },
+    {
+      "title": "The Ministry for the Future",
+      "author": "Kim Stanley Robinson",
+      "url": "https://www.hachette.co.uk/titles/kim-stanley-robinson/the-ministry-for-the-future/9780356508832/",
+      "quote": "What's the monetary value of human civilization?"
+    }
+  ],
+  "2019": [
+    {
+      "title": "The Perfect Predator",
+      "author": "Steffanie Strathdee & Thomas Patterson",
+      "url": "https://www.hachettebookgroup.com/titles/steffanie-strathdee/the-perfect-predator/9780316418089/?lens=grand-central-publishing",
+      "quote": "It's no joke that hospitals are now often referred to as the worst place to get well."
+    },
+    {
+      "title": "The Pandemic Century",
+      "author": "Mark Honigsbaum",
+      "url": "https://books.google.com/books/about/The_Pandemic_Century.html?id=VqasvAEACAAJ",
+      "quote": "we assist microbes to occupy new ecological niches and spread to new places"
+    },
+    {
+      "title": "Deep Medicine",
+      "author": "Eric Topol",
+      "url": "https://www.hachettebookgroup.com/titles/eric-j-topol/deep-medicine/9781541644632/?lens=basic-books",
+      "quote": "Eventually, doctors will adopt AI and algorithms as their work partners."
+    },
+    {
+      "title": "The Art of Statistics",
+      "author": "David Spiegelhalter",
+      "url": "https://www.hachettebookgroup.com/titles/david-spiegelhalter/the-art-of-statistics/9781541618527/",
+      "quote": "More data means that we need to be even more aware of what the evidence is actually worth."
+    },
+    {
+      "title": "Invisible Women",
+      "author": "Caroline Criado Perez",
+      "url": "https://www.penguin.co.uk/books/435554/invisible-women-by-perez-caroline-criado/9781473548299",
+      "quote": "It doesn’t make sense if you care about accurate data."
+    },
+    {
+      "title": "The Technology Trap",
+      "author": "Carl Benedikt Frey",
+      "url": "https://press.princeton.edu/books/paperback/9780691210797/the-technology-trap",
+      "quote": "substituted animal power for human energy and time."
+    },
+    {
+      "title": "The Mosquito",
+      "author": "Timothy Winegard",
+      "url": "https://www.penguinrandomhouse.com/books/576149/the-mosquito-by-timothy-c-winegard/",
+      "quote": "And the gin and tonic cocktail was born."
+    },
+    {
+      "title": "The AI Does Not Hate You",
+      "author": "Tom Chivers",
+      "url": "https://www.hachetteindia.com/Home/bookdetails/Info/9781474608787/the-ai-does-not-hate-you",
+      "quote": "if you have all these plants that are the same, one virus kills them all."
+    },
+    {
+      "title": "The Body",
+      "author": "Bill Bryson",
+      "url": "https://www.penguinrandomhouse.com/books/239783/the-body-by-bill-bryson/9780385539319/",
+      "quote": "Think of it: there is enough of you to leave the solar system."
+    },
+    {
+      "title": "Recursion",
+      "author": "Blake Crouch",
+      "url": "https://www.penguinrandomhouse.com/books/553713/recursion-by-blake-crouch/9781524759780/",
+      "quote": "Perhaps memory is fundamental, the thing from which time emerges."
+    }
+  ],
+  "2018": [
+    {
+      "title": "The Book of Why",
+      "author": "Judea Pearl & Dana Mackenzie",
+      "url": "https://www.hachettebookgroup.com/titles/judea-pearl/the-book-of-why/9780465097616/",
+      "quote": "Data do not understand causes and effects; humans do."
+    },
+    {
+      "title": "Bad Blood",
+      "author": "John Carreyrou",
+      "url": "https://www.penguinrandomhouse.com/books/549478/bad-blood-by-john-carreyrou/",
+      "quote": "The way Theranos is operating is like trying to build a bus while you’re driving the bus."
+    },
+    {
+      "title": "Influenza",
+      "author": "Jeremy Brown",
+      "url": "https://books.google.com/books/about/Influenza.html?id=KpZ5DwAAQBAJ",
+      "quote": "You know who the killer is, but you can’t jump in and save the victim."
+    },
+    {
+      "title": "The Tangled Tree",
+      "author": "David Quammen",
+      "url": "https://books.google.com/books?id=0yw_uQEACAAJ",
+      "quote": "The stability of species represented the bedrock of natural history."
+    },
+    {
+      "title": "The Deep Learning Revolution",
+      "author": "Terrence Sejnowski",
+      "url": "https://mitpress.mit.edu/9780262038034/the-deep-learning-revolution/",
+      "quote": "Backprop, in particular, scales extremely well."
+    },
+    {
+      "title": "The Model Thinker",
+      "author": "Scott Page",
+      "url": "https://www.hachettebookgroup.com/titles/scott-e-page/the-model-thinker/9780465094622/?lens=basic-books",
+      "quote": "To rely on a single model is hubris."
+    },
+    {
+      "title": "Hello World",
+      "author": "Hannah Fry",
+      "url": "https://www.penguin.co.uk/books/436025/hello-world-by-fry-hannah/9781473562424",
+      "quote": "Why is this app giving me all this stuff for free?"
+    },
+    {
+      "title": "The Poison Squad",
+      "author": "Deborah Blum",
+      "url": "https://books.google.com/books/about/The_Poison_Squad.html?id=2VhwDwAAQBAJ",
+      "quote": "allowing good science to help make good decisions."
+    },
+    {
+      "title": "The Fifth Risk",
+      "author": "Michael Lewis",
+      "url": "https://www.penguin.co.uk/books/311900/the-fifth-risk-by-lewis-michael/9780241379554",
+      "quote": "It is what you never learned that might have saved you."
+    },
+    {
+      "title": "The Calculating Stars",
+      "author": "Mary Robinette Kowal",
+      "url": "https://books.google.com/books/about/The_Calculating_Stars.html?id=jvoyDwAAQBAJ",
+      "quote": "It’s hard to convince people that catastrophic weather changes are coming on a nice day."
+    }
+  ],
+  "2017": [
+    {
+      "title": "The Vaccine Race",
+      "author": "Meredith Wadman",
+      "url": "https://www.penguinrandomhouse.com/books/317042/the-vaccine-race-by-meredith-wadman/9780143111313/",
+      "quote": "Rabies is the most lethal infectious disease to afflict humans."
+    },
+    {
+      "title": "Deadliest Enemy",
+      "author": "Michael Osterholm & Mark Olshaker",
+      "url": "https://www.hachettebookgroup.com/titles/mark-olshaker/deadliest-enemy/9780316343688/",
+      "quote": "The great point is to bring them the real facts."
+    },
+    {
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "url": "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/copyright-page01.html",
+      "quote": "The fastest and most reliable network request is no network request at all!"
+    },
+    {
+      "title": "A Crack in Creation",
+      "author": "Jennifer Doudna & Samuel Sternberg",
+      "url": "https://www.penguin.co.uk/books/432522/a-crack-in-creation-by-jennifer-doudna/9781473524194",
+      "quote": "The power to control our species’ genetic future is awesome and terrifying."
+    },
+    {
+      "title": "Big Chicken",
+      "author": "Maryn McKenna",
+      "url": "https://books.google.com/books?id=x--VDgAAQBAJ",
+      "quote": "But as Acronizing became widespread, so too did its misuse."
+    },
+    {
+      "title": "The Butchering Art",
+      "author": "Lindsey Fitzharris",
+      "url": "https://www.penguin.co.uk/books/295292/the-butchering-art-by-fitzharris-lindsey/9780241262511",
+      "quote": "Knives and saws were wiped free of gore with nothing more than dirty rags, if at all."
+    },
+    {
+      "title": "The Death of Expertise",
+      "author": "Tom Nichols",
+      "url": "https://books.google.com/books/about/The_Death_of_Expertise.html?id=-KP_DQAAQBAJ",
+      "quote": "No, the bigger problem is that we’re proud of not knowing things."
+    },
+    {
+      "title": "Life 3.0",
+      "author": "Max Tegmark",
+      "url": "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/",
+      "quote": "Did I build the right system?"
+    },
+    {
+      "title": "The One Device",
+      "author": "Brian Merchant",
+      "url": "https://www.hachettebookgroup.com/titles/brian-merchant/the-one-device/9780316546119/?lens=little-brown",
+      "quote": "There was a problem, however: his battery kept catching fire."
+    },
+    {
+      "title": "New York 2140",
+      "author": "Kim Stanley Robinson",
+      "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/new-york-2140/9780316262347/",
+      "quote": "History is humankind trying to get a grip."
+    }
+  ],
+  "2016": [
+    {
+      "title": "How to Survive a Plague",
+      "author": "David France",
+      "url": "https://www.panmacmillan.com/authors/david-france/how-to-survive-a-plague/9781509839414",
+      "quote": "They talked about it in terms of money, not human suffering."
+    },
+    {
+      "title": "Pandemic",
+      "author": "Sonia Shah",
+      "url": "https://www.penguinrandomhouse.com/books/537609/pandemic-by-soniashah/",
+      "quote": "The choices were between predictable costs and unpredictable benefits."
+    },
+    {
+      "title": "The Gene",
+      "author": "Siddhartha Mukherjee",
+      "url": "https://www.simonandschuster.net/books/The-Gene/Siddhartha-Mukherjee/9781476733500",
+      "quote": "Normalcy is the antithesis of evolution."
+    },
+    {
+      "title": "Deep Learning",
+      "author": "Ian Goodfellow, Yoshua Bengio & Aaron Courville",
+      "url": "https://www.penguinrandomhouse.com/books/657340/deep-learning-by-ian-goodfellow-yoshua-bengio-and-aaron-courville/",
+      "quote": "The ability to perform well on previously unobserved inputs is called generalization."
+    },
+    {
+      "title": "Weapons of Math Destruction",
+      "author": "Cathy O’Neil",
+      "url": "https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/",
+      "quote": "Big Data processes codify the past."
+    },
+    {
+      "title": "The Fever of 1721",
+      "author": "Stephen Coss",
+      "url": "https://books.google.com/books/about/The_Fever_of_1721.html?id=J9yoCwAAQBAJ",
+      "quote": "insistence on the preeminence of liberty"
+    },
+    {
+      "title": "I Contain Multitudes",
+      "author": "Ed Yong",
+      "url": "https://books.google.com/books/about/I_Contain_Multitudes.html?id=Qa3OxQEACAAJ",
+      "quote": "All zoology is really ecology."
+    },
+    {
+      "title": "The Perfect Bet",
+      "author": "Adam Kucharski",
+      "url": "https://www.hachettebookgroup.com/titles/adam-kucharski/the-perfect-bet/9780465098590/?lens=basic-books",
+      "quote": "the irony is that even truly random sequences can contain seemingly nonrandom patterns."
+    },
+    {
+      "title": "The Industries of the Future",
+      "author": "Alec Ross",
+      "url": "https://books.google.com/books/about/The_Industries_of_the_Future.html?id=Wo68jgEACAAJ",
+      "quote": "Serendipity fades with everything we hand over to algorithms."
+    },
+    {
+      "title": "Dark Matter",
+      "author": "Blake Crouch",
+      "url": "https://www.penguinrandomhouse.com/books/253400/dark-matter-by-blake-crouch/9781101904220/",
+      "quote": "You see that what you thought was the entire world is only a small pool."
+    }
+  ],
+  "2015": [
+    {
+      "title": "The Chimp and the River",
+      "author": "David Quammen",
+      "url": "https://davidquammen.com/february-2015-the-chimp-and-the-river/",
+      "quote": "That the AIDS pandemic is traceable to a single contingent event."
+    },
+    {
+      "title": "Superforecasting",
+      "author": "Philip Tetlock & Dan Gardner",
+      "url": "https://www.penguinrandomhouse.com/books/227815/superforecasting-by-philip-e-tetlock-and-dan-gardner/9780804136709/",
+      "quote": "For superforecasters, beliefs are hypotheses to be tested, not treasures to be guarded."
+    },
+    {
+      "title": "The Vital Question",
+      "author": "Nick Lane",
+      "url": "https://wwnorton.co.uk/books/9780393088816-the-vital-question",
+      "quote": "One begins to wonder if all the most interesting problems in physics are now in biology."
+    },
+    {
+      "title": "The Master Algorithm",
+      "author": "Pedro Domingos",
+      "url": "https://www.hachettebookgroup.com/titles/pedro-domingos/the-master-algorithm/9780465061921/?lens=basic-books",
+      "quote": "A good learner is forever walking the narrow path between blindness and hallucination."
+    },
+    {
+      "title": "The Most Good You Can Do",
+      "author": "Peter Singer",
+      "url": "https://books.google.com/books/about/The_Most_Good_You_Can_Do.html?id=bZ7YBQAAQBAJ",
+      "quote": "Living a fully ethical life involves doing the most good we can."
+    },
+    {
+      "title": "The Patient Will See You Now",
+      "author": "Eric Topol",
+      "url": "https://books.google.com/books/about/The_Patient_Will_See_You_Now.html?id=HfXQDQAAQBAJ",
+      "quote": "Nothing about me without me"
+    },
+    {
+      "title": "Rise of the Robots",
+      "author": "Martin Ford",
+      "url": "https://www.simonandschuster.co.uk/books/The-Rise-of-the-Robots/Martin-Ford/9781780747507",
+      "quote": "Imagine the uproar when Uber’s cars start arriving without drivers."
+    },
+    {
+      "title": "The Invention of Nature",
+      "author": "Andrea Wulf",
+      "url": "https://www.penguinrandomhouse.com/books/227866/the-invention-of-nature-by-andrea-wulf/9780385350679/",
+      "quote": "Knowledge, Humboldt believed, had to be shared, exchanged and made available to everybody."
+    },
+    {
+      "title": "The Planet Remade",
+      "author": "Oliver Morton",
+      "url": "https://press.princeton.edu/books/hardcover/9780691148250/the-planet-remade",
+      "quote": "A tree grows into the air because it grows out of the air."
+    },
+    {
+      "title": "Seveneves",
+      "author": "Neal Stephenson",
+      "url": "https://books.google.com/books/about/Seveneves.html?id=e4rYBQAAQBAJ",
+      "quote": "The moon blew up without warning and for no apparent reason."
+    }
+  ]
+}
