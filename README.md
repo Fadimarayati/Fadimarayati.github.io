@@ -7,7 +7,7 @@ Personal reading list & scientific research library hosted on GitHub Pages at [h
 - **Google Scholar:** https://scholar.google.com/citations?user=fAQVs9wAAAAJ&hl=en
 - **ResearchGate:** https://www.researchgate.net/profile/Bahjat-Fadi-Marayati
 - **ORCID:** https://orcid.org/0000-0003-2627-8492
-- **LinkedIn:** https://www.linkedin.com/in/b-fadi-marayati-b54663256/
+- **LinkedIn:** https://www.linkedin.com/in/fadimarayati/
 - **X:** https://x.com/RNAloops
 
 ## Updating the site
